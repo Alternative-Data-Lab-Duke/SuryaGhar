@@ -62,3 +62,6 @@ python scripts/build_final.py
 ```
 
 Note: `check_lgd.py` downloads the LGD list as of the day you run it, so results can change if districts change.
+## Full method
+
+See [METHODS.md](METHODS.md) for the detailed geospatial processing steps.
