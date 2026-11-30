@@ -1,0 +1,15 @@
+column,description
+dist_lgd,LGD district code (current LGD list)
+district_name / state_name / state_lgd,Official LGD names and state code
+status,exact = boundary matches current district; approximate = see notes; no data = no boundary yet
+notes,Why a row is approximate or has no data
+district_name_boundary_file,District name(s) in the boundary file used for this row
+ntl_mean_12m,"NASA Black Marble VNP46A3, AllAngle_Composite_Snow_Free: average of 12 monthly district means, Nov 2025 to Oct 2026, nW/cm2/sr"
+ntl_sum_monthly_avg,Average monthly sum of radiance over all valid pixels in the district (larger districts score higher)
+ntl_months_with_data,Months with at least one valid pixel (max 12)
+ntl_avg_pct_valid,Average share of district pixels with usable night lights data
+ntl_avg_pct_good_quality,Average share of usable pixels with quality flag 0 (good)
+pvout_daily_kwh_per_kwp,"Global Solar Atlas v2.13 PVOUT: long-term average daily output of 1 kWp of PV, district average"
+pvout_yearly_kwh_per_kwp,pvout_daily_kwh_per_kwp x 365
+pvout_daily_min / max,Lowest and highest pixel values in the district
+"solar_pixels_total / valid, solar_pct_valid",Pixel counts for the solar layer (about 1 km pixels)
