@@ -227,14 +227,14 @@ The parent districts for Ladakh, Polavaram and Markapuram were checked against o
 
 | Check | Result |
 |---|---|
-| Night lights map lines up with district borders | ✅ Top-left corner exactly at 40°N, 60°E |
-| Every district gets at least one square | ✅ Night lights and solar |
-| All 12 months complete | ✅ After replacing Nov 2026 with Nov 2025 |
-| Each district code appears once | ✅ 790 unique codes |
-| Brightest districts make sense | ✅ New Delhi, Mumbai, Kolkata, East Delhi, Hyderabad |
-| Darkest districts make sense | ✅ Remote hill districts such as Saitual, Leh, Anjaw, Lahaul and Spiti |
-| Sunniest districts make sense | ✅ Lahaul and Spiti and western Rajasthan (about 4.8) |
-| Least sunny districts make sense | ✅ Arunachal Pradesh (about 3.0) |
+| Night lights map lines up with district borders | Top-left corner exactly at 40°N, 60°E |
+| Every district gets at least one square | Night lights and solar |
+| All 12 months complete | After replacing Nov 2026 with Nov 2025 |
+| Each district code appears once | 790 unique codes |
+| Brightest districts make sense | New Delhi, Mumbai, Kolkata, East Delhi, Hyderabad |
+| Darkest districts make sense | Remote hill districts such as Saitual, Leh, Anjaw, Lahaul and Spiti |
+| Sunniest districts make sense | Lahaul and Spiti and western Rajasthan (about 4.8) |
+| Least sunny districts make sense | Arunachal Pradesh (about 3.0) |
 
 **Still to do:** compare our numbers with independent district data, such as population, income or electricity connections, and spot-check solar values against points on the Global Solar Atlas website.
 

@@ -4,14 +4,14 @@
 
 This project turns satellite maps into a simple table with **one row for every district in India (790)**. For each district, it gives two scores:
 
-* ☀️ **Solar score:** how much electricity solar panels would make there
-* 🌙 **Night lights score:** how bright the district is at night, a sign of how many people, homes and businesses use electricity
+* **Solar score:** how much electricity solar panels would make there
+* **Night lights score:** how bright the district is at night, a sign of how many people, homes and businesses use electricity
 
 Built by the **Duke Alternative Data Lab** with **EkStep's Data DHARA** team, for India's **PM Surya Ghar** rooftop solar scheme. The table is designed to go into the **DHARA Toolkit**, which only accepts tables, not satellite images.
 
 ---
 
-## ⭐ Start here: the main table
+## Start here: the main table
 
 **File:** [`outputs/final/suryaghar_district_features.csv`](outputs/final/suryaghar_district_features.csv)
 
@@ -46,7 +46,7 @@ Most other columns are quality checks that show how much data went into each sco
 
 ---
 
-## 📁 What's in this repo
+## What's in this repo
 
 ```
 SuryaGhar/
@@ -55,7 +55,7 @@ SuryaGhar/
 ├── requirements.txt           ← Python packages needed
 ├── scripts/                   ← all the code
 └── outputs/
-    ├── final/                 ← ⭐ the finished tables
+    ├── final/                 ← the finished tables
     │   ├── suryaghar_district_features.csv           (main table)
     │   ├── suryaghar_nightlights_district_month.csv  (night lights by month)
     │   ├── data_dictionary.csv                       (what each column means)
@@ -65,7 +65,7 @@ SuryaGhar/
 
 ---
 
-## 🛰️ Data sources
+## Data sources
 
 | Data | What it is | Period | License |
 |---|---|---|---|
@@ -78,17 +78,17 @@ The raw satellite files (about 12 GB) are too large for GitHub. They're stored i
 
 ---
 
-## 🔍 How it was made (short version)
+## How it was made (short version)
 
 1. **Night lights:** joined NASA's 16 map pieces covering India into one map per month, removed cloudy and poor-quality spots, and averaged the brightness of every square inside each district. Then averaged the 12 months.
 2. **Solar:** took the Global Solar Atlas values for every ~1 km square inside each district and averaged them. We did not recalculate solar output ourselves.
 3. **Matched to today's official district list:** folded districts that no longer exist back into their parents, added new districts, and used official names and codes.
 
-👉 **Full details, choices and checks:** [`DATA_PROCESSING.md`](DATA_PROCESSING.md)
+**Full details, choices and checks:** [`DATA_PROCESSING.md`](DATA_PROCESSING.md)
 
 ---
 
-## ✅ Quick sense check
+## Quick sense check
 
 * **Brightest at night:** New Delhi, Mumbai, Kolkata, East Delhi, Hyderabad
 * **Darkest at night:** remote hill districts such as Saitual, Leh, Anjaw, Lahaul and Spiti
@@ -97,7 +97,7 @@ The raw satellite files (about 12 GB) are too large for GitHub. They're stored i
 
 ---
 
-## ⚠️ Known limits
+## Known limits
 
 * **19 new districts have no data yet** (6 in Ladakh, 3 in Delhi, and others). There's no public border map for them, so their area is still counted inside the district they were split from.
 * **Delhi was reorganised**, so Delhi rows use the older layout.
@@ -108,7 +108,7 @@ The raw satellite files (about 12 GB) are too large for GitHub. They're stored i
 
 ---
 
-## 🔜 Next steps
+## Next steps
 
 * Add **building and rooftop data** from Google Open Buildings
 * Put the main table through the **DHARA Toolkit** and check how well it matches district codes
@@ -116,7 +116,7 @@ The raw satellite files (about 12 GB) are too large for GitHub. They're stored i
 
 ---
 
-## 🔁 How to rerun it
+## How to rerun it
 
 You'll need Python 3 and the raw files from the Drive folder.
 
@@ -132,8 +132,8 @@ curl -L -o data/boundaries/LGD_Districts.geojsonl.7z https://github.com/ramSerap
 python -c "import py7zr; py7zr.SevenZipFile('data/boundaries/LGD_Districts.geojsonl.7z').extractall('data/boundaries')"
 
 # 3. Put the raw files in place
-#    NASA .h5 files  -> ~/Downloads/SuryaGhar_raw/
-#    Solar zip       -> unzip into data/solar/
+# NASA .h5 files  -> ~/Downloads/SuryaGhar_raw/
+# Solar zip       -> unzip into data/solar/
 
 # 4. Run the steps in order
 python scripts/nightlights_to_districts.py
@@ -146,7 +146,7 @@ The `check_*.py` scripts are optional checks. `check_lgd.py` downloads the offic
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 `main` is protected. To add or change anything:
 
@@ -157,7 +157,7 @@ The `check_*.py` scripts are optional checks. `check_lgd.py` downloads the offic
 
 ---
 
-## 📝 Credits
+## Credits
 
 * NASA Black Marble (VNP46A3), distributed by NASA LAADS DAAC
 * Global Solar Atlas 2.0, developed and operated by Solargis s.r.o. on behalf of the World Bank Group, using Solargis data, with funding from the Energy Sector Management Assistance Program (ESMAP)
