@@ -1,67 +1,165 @@
-# Surya Ghar district tables
+# Surya Ghar: District Solar Readiness Tables
 
-District level tables for the Duke Alternative Data Lab and EkStep Data DHARA Surya Ghar project. They turn satellite night lights and solar potential maps into one row per Indian district, keyed by LGD district code, because the DHARA Toolkit only takes tables.
+**Which Indian districts are most ready for rooftop solar?**
 
-## Outputs (in `outputs/final/`)
+This project turns satellite maps into a simple table with **one row for every district in India (790)**. For each district, it gives two scores:
 
-| File | What it is |
-|---|---|
-| `suryaghar_district_features.csv` | Main table. One row per current LGD district (790), with night lights and solar potential |
-| `suryaghar_nightlights_district_month.csv` | Night lights by district and month (771 districts x 12 months) |
-| `data_dictionary.csv` | What every column means |
-| `lgd_districts_2026-11-28.csv` | The LGD district list the table was checked against |
+* ☀️ **Solar score:** how much electricity solar panels would make there
+* 🌙 **Night lights score:** how bright the district is at night, a sign of how many people, homes and businesses use electricity
 
-## Data sources
+Built by the **Duke Alternative Data Lab** with **EkStep's Data DHARA** team, for India's **PM Surya Ghar** rooftop solar scheme. The table is designed to go into the **DHARA Toolkit**, which only accepts tables, not satellite images.
 
-* **NASA Black Marble night lights, VNP46A3 monthly (Collection 2):** Nov 2025 to Oct 2026, the 16 tiles covering India (h24 to h27, v05 to v08), 192 HDF5 files, about 12 GB. Layer used: `AllAngle_Composite_Snow_Free`, in nW/cm2/sr. Source: NASA LAADS DAAC. Raw files are in the Data DHARA Drive folder "Surya Ghar raw data".
-* **Global Solar Atlas PVOUT, World file, v2.13:** long-term average daily output of 1 kWp of solar panels (kWh/kWp per day), about 1 km pixels. License: CC BY 4.0 plus the Global Solar Atlas terms of use.
-* **District boundaries:** `LGD_Districts` from github.com/ramSeraph/indian_admin_boundaries (from LGD/Bharatmaps, CC0; attribute DataMeet and the government source).
-* **Current LGD district list:** ramseraph.github.io/opendata/lgd (copy of lgdirectory.gov.in), snapshot of 28 Nov 2026.
+---
 
-## Method
+## ⭐ Start here: the main table
 
-1. Each month, join the 16 night lights tiles into one India map and blank out missing pixels (quality flag 255).
-2. Assign every pixel to the district that contains its centre.
-3. Average per district: 12 monthly means for night lights, and one long-term average for solar.
-4. Match to the current LGD list: fold districts that no longer exist back into their parents, use official LGD names, and flag anything approximate.
+**File:** [`outputs/final/suryaghar_district_features.csv`](outputs/final/suryaghar_district_features.csv)
 
-## Why Nov 2025 and not Nov 2026
+* 790 rows, one per district, keyed by the official **LGD district code** (`dist_lgd`)
+* Opens in Excel or Google Sheets
+* What every column means: [`outputs/final/data_dictionary.csv`](outputs/final/data_dictionary.csv)
 
-NASA's Nov 2026 file was released early, on 13 Nov 2026, and had only 0.5 passes per pixel. Normal months have 6 to 16. We replaced it with Nov 2025 to get 12 full months.
+### Example row (rounded)
 
-## Known limits (see the `status` and `notes` columns)
+| dist_lgd | district_name | state_name | status | Solar score | Night lights score |
+|---|---|---|---|---|---|
+| 744 | Anakapalli | Andhra Pradesh | exact | 4.14 | 1.84 |
 
-* 740 rows exact, 31 approximate, 19 no data.
-* 9 Rajasthan districts scrapped in Dec 2024, plus Mahe and Yanam, are folded back into their parent districts.
-* 19 newer districts (Ladakh, Delhi, MP, Arunachal, Andhra, Gujarat, Haryana, Goa, Nagaland) have no public boundary yet. Their parent district's values still cover the pre-split area.
-* Delhi was redrawn, so Delhi values use older boundaries. Shahdara is not in the current LGD list and is left out.
-* Mirpur and Muzaffarabad have no LGD code and are not included.
-* Night lights in monsoon months (Jun to Aug) have more cloud gaps. See `pct_valid`.
-* Rooftop data is not included yet. VEDAS covers only 3 cities.
+**How to read it:** in Anakapalli, a 1 kW solar setup makes about **4.1 units of electricity a day** (about 1,510 a year). Its night lights score of **1.84** means it's a moderately lit district: towns and villages rather than a big city. For comparison, New Delhi is about 65.
 
-## How to rerun
+### The two columns that matter most
+
+| Column | What it means | Range across India |
+|---|---|---|
+| `pvout_daily_kwh_per_kwp` | **Solar score.** Average daily electricity from 1 kW of solar panels (kWh) | 2.99 (Kurung Kumey, Arunachal Pradesh) to 4.83 (Lahaul and Spiti, Himachal Pradesh) |
+| `ntl_mean_12m` | **Night lights score.** Average night-time brightness over 12 months | 0.03 (Saitual, Mizoram) to 65.2 (New Delhi) |
+
+Most other columns are quality checks that show how much data went into each score.
+
+### How much to trust each row (`status` column)
+
+| Status | Count | Meaning |
+|---|---|---|
+| **exact** | 740 | The district's border on our map matches the district today |
+| **approximate** | 31 | Close but not perfect, for example a district that was recently split or merged. The `notes` column explains why. |
+| **no data** | 19 | A new district with no public border map yet |
+
+---
+
+## 📁 What's in this repo
+
+```
+SuryaGhar/
+├── README.md                  ← you are here
+├── DATA_PROCESSING.md         ← full step-by-step method
+├── requirements.txt           ← Python packages needed
+├── scripts/                   ← all the code
+└── outputs/
+    ├── final/                 ← ⭐ the finished tables
+    │   ├── suryaghar_district_features.csv           (main table)
+    │   ├── suryaghar_nightlights_district_month.csv  (night lights by month)
+    │   ├── data_dictionary.csv                       (what each column means)
+    │   └── lgd_districts_2026-11-28.csv              (official district list we matched to)
+    └── (in-between files used to build the final tables)
+```
+
+---
+
+## 🛰️ Data sources
+
+| Data | What it is | Period | License |
+|---|---|---|---|
+| **NASA Black Marble (VNP46A3)** | Monthly satellite photos of India at night, about 500 m detail | Nov 2025 to Oct 2026 | NASA open data |
+| **Global Solar Atlas v2.13 (PVOUT)** | Solar electricity potential for every ~1 km square, from the World Bank and Solargis | Long-term average up to 2025 | CC BY 4.0 + Global Solar Atlas terms |
+| **District boundaries (LGD_Districts)** | Official district borders with LGD codes, from Bharatmaps (NIC), archived at [ramSeraph/indian_admin_boundaries](https://github.com/ramSeraph/indian_admin_boundaries) | Around 2023 to 2024 | CC0 (credit DataMeet and the government source) |
+| **LGD district list** | The government's current official list of districts and codes, from [ramseraph.github.io/opendata/lgd](https://ramseraph.github.io/opendata/lgd) | 28 Nov 2026 | Government open data |
+
+The raw satellite files (about 12 GB) are too large for GitHub. They're stored in the Data DHARA Google Drive folder **"Surya Ghar raw data"**.
+
+---
+
+## 🔍 How it was made (short version)
+
+1. **Night lights:** joined NASA's 16 map pieces covering India into one map per month, removed cloudy and poor-quality spots, and averaged the brightness of every square inside each district. Then averaged the 12 months.
+2. **Solar:** took the Global Solar Atlas values for every ~1 km square inside each district and averaged them. We did not recalculate solar output ourselves.
+3. **Matched to today's official district list:** folded districts that no longer exist back into their parents, added new districts, and used official names and codes.
+
+👉 **Full details, choices and checks:** [`DATA_PROCESSING.md`](DATA_PROCESSING.md)
+
+---
+
+## ✅ Quick sense check
+
+* **Brightest at night:** New Delhi, Mumbai, Kolkata, East Delhi, Hyderabad
+* **Darkest at night:** remote hill districts such as Saitual, Leh, Anjaw, Lahaul and Spiti
+* **Sunniest:** Lahaul and Spiti, and western Rajasthan (Jodhpur, Phalodi, Balotra, Pali)
+* **Least sunny:** Arunachal Pradesh (Kurung Kumey, Kra Daadi, Shi Yomi)
+
+---
+
+## ⚠️ Known limits
+
+* **19 new districts have no data yet** (6 in Ladakh, 3 in Delhi, and others). There's no public border map for them, so their area is still counted inside the district they were split from.
+* **Delhi was reorganised**, so Delhi rows use the older layout.
+* **Night lights aren't adjusted for population.** A small, crowded city district will score high.
+* **The solar score is a long-term average**, not specific to these 12 months.
+* **Rooftop data isn't included yet.** ISRO's VEDAS covers only 3 cities. Google Open Buildings is being tested as a national option.
+* **Night lights work as a signal in India**, where most places light up at night. They may be less useful in places that limit outdoor lighting.
+
+---
+
+## 🔜 Next steps
+
+* Add **building and rooftop data** from Google Open Buildings
+* Put the main table through the **DHARA Toolkit** and check how well it matches district codes
+* **Check the numbers** against independent district data, such as population or income
+
+---
+
+## 🔁 How to rerun it
+
+You'll need Python 3 and the raw files from the Drive folder.
 
 ```bash
-python3 -m venv .venv && source .venv/bin/activate
+# 1. Set up
+python3 -m venv .venv
+source .venv/bin/activate
 pip install -r requirements.txt
 
-# Boundaries
+# 2. Get the district boundaries
 mkdir -p data/boundaries data/solar outputs
 curl -L -o data/boundaries/LGD_Districts.geojsonl.7z https://github.com/ramSeraph/indian_admin_boundaries/releases/download/districts/LGD_Districts.geojsonl.7z
 python -c "import py7zr; py7zr.SevenZipFile('data/boundaries/LGD_Districts.geojsonl.7z').extractall('data/boundaries')"
 
-# Put the raw NASA .h5 files in ~/Downloads/SuryaGhar_raw/ and unzip the solar file into data/solar/
+# 3. Put the raw files in place
+#    NASA .h5 files  -> ~/Downloads/SuryaGhar_raw/
+#    Solar zip       -> unzip into data/solar/
 
-python scripts/check_files.py
-python scripts/check_months.py
+# 4. Run the steps in order
 python scripts/nightlights_to_districts.py
-python scripts/check_nightlights.py
 python scripts/solar_to_districts.py
-python scripts/check_lgd.py          # also saves the current LGD list
+python scripts/check_lgd.py
 python scripts/build_final.py
 ```
 
-Note: `check_lgd.py` downloads the LGD list as of the day you run it, so results can change if districts change.
-## Full method
+The `check_*.py` scripts are optional checks. `check_lgd.py` downloads the official district list as of the day you run it, so results can change if districts change.
 
-See [METHODS.md](METHODS.md) for the detailed geospatial processing steps.
+---
+
+## 🤝 Contributing
+
+`main` is protected. To add or change anything:
+
+1. Create a new branch: `git checkout -b your-branch-name`
+2. Make your changes and push the branch
+3. Open a **pull request** on GitHub
+4. One team member reviews and approves it before it's merged
+
+---
+
+## 📝 Credits
+
+* NASA Black Marble (VNP46A3), distributed by NASA LAADS DAAC
+* Global Solar Atlas 2.0, developed and operated by Solargis s.r.o. on behalf of the World Bank Group, using Solargis data, with funding from the Energy Sector Management Assistance Program (ESMAP)
+* District boundaries: Bharatmaps / NIC, via DataMeet and ramSeraph
+* LGD district list: Local Government Directory, Government of India
