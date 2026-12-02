@@ -8,6 +8,8 @@ This project turns satellite maps into a simple table with **one row for every d
 * **Night lights score:** how bright is the district at night? A sign of how many people, homes and businesses use electricity.
 * **Buildings:** how many buildings are there, and how much roof space do they roughly offer?
 
+It then combines them into a rough **rooftop solar potential**: how much electricity panels on the district's roofs could make in a year.
+
 Built by the **Duke Alternative Data Lab** with **EkStep's Data DHARA** team, for India's **PM Surya Ghar** rooftop solar scheme. The table is designed to go into the **DHARA Toolkit**, which only accepts tables, not satellite images.
 
 ---
@@ -26,7 +28,7 @@ Built by the **Duke Alternative Data Lab** with **EkStep's Data DHARA** team, fo
 |---|---|---|---|---|---|---|---|
 | 744 | Anakapalli | Andhra Pradesh | exact | 4.14 | 1.84 | 410,018 | 35.5 |
 
-**How to read it:** in Anakapalli, a 1 kW solar setup makes about **4.1 units of electricity a day** (about 1,510 a year). Its night lights score of **1.84** means it's a moderately lit district: towns and villages rather than a big city. For comparison, New Delhi is about 65. It has about **410,000 buildings** covering about **35 sq km** of ground, or about 100 buildings per sq km.
+**How to read it:** in Anakapalli, a 1 kW solar setup makes about **4.1 units of electricity a day** (about 1,510 a year). Its night lights score of **1.84** means it's a moderately lit district: towns and villages rather than a big city. For comparison, New Delhi is about 65. It has about **410,000 buildings** covering about **35 sq km** of ground, or about 100 buildings per sq km. If panels went on 30% of that roof space, they could make roughly **1,600 GWh (1.6 billion units) of electricity a year**.
 
 ### The columns that matter most
 
@@ -37,7 +39,25 @@ Built by the **Duke Alternative Data Lab** with **EkStep's Data DHARA** team, fo
 | `bldg_footprint_area_km2` | **Roof space (rough).** Total ground covered by buildings, in sq km | 0.08 (Niuland, Nagaland) to 257 (Pune) |
 | `bldg_per_km2` | **How built-up.** Buildings per sq km | 0.4 (Dibang Valley, Arunachal Pradesh) to 2,124 (Hyderabad) |
 
+| `est_rooftop_gwh_per_year` | **Rooftop solar potential (estimate).** Electricity rooftop panels could make in a year, in GWh (million units) | 3.5 (Niuland, Nagaland) to 12,269 (Pune) |
+
 The building columns all start with `bldg_` and come from Google Open Buildings V3, counting buildings Google was at least 75% confident about.
+
+### How the rooftop estimate works
+
+The two `est_` columns are **estimates, not measurements**. They combine our columns with two published rules of thumb:
+
+| Assumption | Value used | Source |
+|---|---|---|
+| Share of building footprint usable for panels | **30%** | Studies of Indian cities put this between 25% and 50%. We use the cautious end. |
+| Roof space needed per 1 kW of panels | **10 sq m** | MNRE rooftop solar FAQ |
+
+```
+est_rooftop_capacity_mw  = roof space x 30% / 10 sq m per kW
+est_rooftop_gwh_per_year = capacity x yearly solar output per kW
+```
+
+**India total:** about **748 GW** of capacity, making about **1,156 TWh** a year. For comparison, CEEW (2023) estimated 637 GW of rooftop potential for homes only, using a different, survey-based method. Ours counts all buildings, so it's in the same range. The assumptions can be changed in `scripts/add_rooftop_potential.py`, and the script rerun.
 
 Most other columns are quality checks that show how much data went into each score.
 
@@ -62,7 +82,7 @@ SuryaGhar/
 ├── building_footprints/       ← building counts and footprint area per district (Google Open Buildings)
 └── outputs/
     ├── final/                 ← the finished tables
-    │   ├── suryaghar_district_features.csv           (main table: solar, night lights, buildings)
+    │   ├── suryaghar_district_features.csv           (main table: solar, night lights, buildings, rooftop potential)
     │   ├── suryaghar_nightlights_district_month.csv  (night lights by month)
     │   ├── data_dictionary.csv                       (what each column means)
     │   └── lgd_districts_2026-11-28.csv              (official district list we matched to)
@@ -103,7 +123,7 @@ The raw satellite files (about 12 GB) are too large for GitHub. They're stored i
 * **Sunniest:** Lahaul and Spiti, and western Rajasthan (Jodhpur, Phalodi, Balotra, Pali)
 * **Least sunny:** Arunachal Pradesh (Kurung Kumey, Kra Daadi, Shi Yomi)
 * **Most built-up:** Hyderabad, Kolkata, Chennai and Delhi
-* **Most roof space in total:** Pune, Bengaluru Urban, Jaipur, Nashik, Ahmedabad
+* **Most roof space in total, and so the highest rooftop solar potential:** Pune, Bengaluru Urban, Jaipur, Nashik, Ahmedabad
 * **Cross-check:** districts with more buildings per sq km are also brighter at night (correlation 0.89). The two datasets come from different sources, so this agreement supports both.
 
 ---
@@ -115,6 +135,7 @@ The raw satellite files (about 12 GB) are too large for GitHub. They're stored i
 * **Night lights aren't adjusted for population.** A small, crowded city district will score high.
 * **The solar score is a long-term average**, not specific to these 12 months.
 * **Building footprint is not usable roof area.** It's a first estimate of roof space. It doesn't account for shade, roof shape or water tanks, and it counts homes, shops and factories alike.
+* **The rooftop potential columns are rough estimates.** They assume the same 30% usable share everywhere, while real roofs vary by district and building type. Use them to compare and rank districts, not as exact figures.
 * **The building data is older.** Google's model ran in May 2023 on images of varying dates, while night lights are Nov 2025 to Oct 2026. That's fine for comparing districts, but not for exact current counts.
 * **The 75% confidence cut-off matters.** At 65%, Google finds about 515 million buildings instead of 292 million. All four cut-offs are in `building_footprints/`.
 * **Leh Ladakh and South Andamans** may be missing some buildings (`bldg_coverage_status` = catalog_gap).
@@ -124,8 +145,7 @@ The raw satellite files (about 12 GB) are too large for GitHub. They're stored i
 
 ## Next steps
 
-* Agree on the **building confidence cut-off** (currently 75%)
-* Estimate **rooftop solar potential** per district (roof space × solar score)
+* Agree on the **building confidence cut-off** (currently 75%) and the **rooftop assumptions** (30% usable, 10 sq m per kW)
 * Put the main table through the **DHARA Toolkit** and check how well it matches district codes
 * **Check the numbers** against independent district data, such as population or income
 
@@ -156,6 +176,7 @@ python scripts/solar_to_districts.py
 python scripts/check_lgd.py
 python scripts/build_final.py
 python scripts/add_building_footprints.py   # adds the building columns
+python scripts/add_rooftop_potential.py     # adds the rooftop solar estimates
 ```
 
 The `check_*.py` scripts are optional checks. `check_lgd.py` downloads the official district list as of the day you run it, so results can change if districts change.

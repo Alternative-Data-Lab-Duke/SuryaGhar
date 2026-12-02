@@ -20,3 +20,5 @@ bldg_per_km2,"Buildings per sq km of district area (bldg_count / district_area_k
 bldg_mean_area_m2,"Average building size in sq m (footprint area / building count)"
 bldg_confidence_threshold,"Google detection score cut-off used for the building columns (0.75). Other cut-offs (0.65, 0.70, 0.85) are in building_footprints/"
 bldg_coverage_status,"published_tiles_scanned = all Google data for the district was read; catalog_gap = part of the district may fall in a Google tile that was not published, so counts may be low (Leh Ladakh, South Andamans); no_boundary = no district boundary yet"
+est_rooftop_capacity_mw,"ESTIMATE, not a measurement. Solar panel capacity that could fit on the district's roofs, in megawatts: bldg_footprint_area_km2 x 30% usable x 1 kW per 10 sq m. Assumptions are set in scripts/add_rooftop_potential.py"
+est_rooftop_gwh_per_year,"ESTIMATE, not a measurement. Electricity those panels could make in a year, in GWh (million units): est_rooftop_capacity_mw x pvout_yearly_kwh_per_kwp"

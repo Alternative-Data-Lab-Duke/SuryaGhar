@@ -24,6 +24,7 @@ Step 3  Solar                Cut out India → average per district
 Step 4  Match to today       Fold old districts, add new ones, use official names
 Step 5  Check & save         Sense checks, final tables, data dictionary
 Step 6  Buildings            Add Google Open Buildings counts and footprint area per district
+Step 7  Rooftop potential    Estimate rooftop solar capacity and yearly electricity per district
 ```
 
 ---
@@ -256,6 +257,38 @@ Building data was added by Debshree Chowdhury (pull request #1). Her full method
 
 ---
 
+## Step 7: Rooftop solar potential (estimate)
+
+This step combines roof space (Step 6) with sunshine (Step 3) to estimate how much electricity rooftop panels could produce in each district.
+
+**Formula:**
+
+```
+est_rooftop_capacity_mw  = bldg_footprint_area_km2 x 30% usable / 10 sq m per kW
+est_rooftop_gwh_per_year = est_rooftop_capacity_mw x pvout_yearly_kwh_per_kwp
+```
+
+**Assumptions:**
+
+| Assumption | Value | Why |
+|---|---|---|
+| Usable share of building footprint | 30% | Studies of Indian cities put the share of roof usable for solar between 25% and 50%, after allowing for shade, water tanks, stairwells, access space and roof shape. We use the cautious end. |
+| Roof space per kW of panels | 10 sq m | MNRE's rooftop solar FAQ: a 1 kW system needs about 10 sq m of shadow-free area. |
+
+**Example (Anakapalli):** 35.5 sq km of footprint x 30% = 10.6 sq km usable, which fits about 1,065 MW of panels. At 1,510 kWh per kW a year, that's about 1,608 GWh a year.
+
+**Sense check:** the India total is about 748 GW. CEEW's 2023 study estimated 637 GW for homes only, using household survey data. Ours includes all buildings, so being somewhat higher is expected.
+
+**Limits:**
+* The same 30% is used everywhere, but real usable share varies by district and building type.
+* Footprint area includes homes, shops and factories. PM Surya Ghar targets homes only.
+* Districts flagged `catalog_gap` (Leh Ladakh, South Andamans) may be underestimated.
+* These are technical estimates. They don't account for cost, roof ownership, grid capacity or whether households want solar.
+
+To test other assumptions, change the two values at the top of `scripts/add_rooftop_potential.py` and rerun it.
+
+---
+
 ## Which script does what
 
 | Script | What it does |
@@ -270,6 +303,7 @@ Building data was added by Debshree Chowdhury (pull request #1). Her full method
 | `check_lgd_details.py` | Looks at the tricky cases (Puducherry, Delhi, Ladakh, new districts) |
 | `build_final.py` | Step 4: folds, flags and builds the final tables |
 | `add_building_footprints.py` | Step 6: adds the building columns to the main table |
+| `add_rooftop_potential.py` | Step 7: adds the rooftop solar estimates to the main table |
 
 ---
 
