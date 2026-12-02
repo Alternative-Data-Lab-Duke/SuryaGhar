@@ -23,6 +23,7 @@ Step 2  Night lights         Join tiles → clean → average per district → 1
 Step 3  Solar                Cut out India → average per district
 Step 4  Match to today       Fold old districts, add new ones, use official names
 Step 5  Check & save         Sense checks, final tables, data dictionary
+Step 6  Buildings            Add Google Open Buildings counts and footprint area per district
 ```
 
 ---
@@ -236,7 +237,22 @@ The parent districts for Ladakh, Polavaram and Markapuram were checked against o
 | Sunniest districts make sense | Lahaul and Spiti and western Rajasthan (about 4.8) |
 | Least sunny districts make sense | Arunachal Pradesh (about 3.0) |
 
+| Building density agrees with night lights | Correlation 0.89 (on log scales) between buildings per sq km and night lights |
+
 **Still to do:** compare our numbers with independent district data, such as population, income or electricity connections, and spot-check solar values against points on the Global Solar Atlas website.
+
+---
+
+## Step 6: Building footprints
+
+Building data was added by Debshree Chowdhury (pull request #1). Her full method, checks and all four confidence cut-offs are in [`building_footprints/README.md`](building_footprints/README.md). In short:
+
+* **Source:** Google Open Buildings V3. Google used AI on satellite images to find buildings and published, for each one, its centre point, footprint area and a confidence score. The model ran in May 2023 on images of varying dates. License: CC BY 4.0.
+* **Method:** each building was assigned to the district its centre falls in, using the same LGD boundary file as our table. Counts and footprint areas were added up per district, and the same 11 folds, Shahdara exclusion and 19 no-data districts were applied.
+* **Cut-off:** the main table uses buildings Google was at least **75%** confident about (292 million buildings, about 24,900 sq km of footprint).
+* **Checks:** all 211 published Google tiles for India were read. Pilot results for Ahmedabad, Gandhinagar and Nagpur were reproduced exactly, and Ahmedabad and Gandhinagar were compared by eye with ISRO's VEDAS maps.
+
+**Joining into the main table:** `scripts/add_building_footprints.py` copies the 0.75 cut-off columns into `suryaghar_district_features.csv`, matched on `dist_lgd`. It checks that both tables have the same 790 districts and the same status for each, and that the 19 no-data districts stay blank. Building columns start with `bldg_`. `district_area_km2` (the exact district area) also comes from this work.
 
 ---
 
@@ -253,6 +269,7 @@ The parent districts for Ladakh, Polavaram and Markapuram were checked against o
 | `check_lgd.py` | Downloads the current official district list and compares it with ours |
 | `check_lgd_details.py` | Looks at the tricky cases (Puducherry, Delhi, Ladakh, new districts) |
 | `build_final.py` | Step 4: folds, flags and builds the final tables |
+| `add_building_footprints.py` | Step 6: adds the building columns to the main table |
 
 ---
 

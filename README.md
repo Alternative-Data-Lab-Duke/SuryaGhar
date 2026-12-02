@@ -2,10 +2,11 @@
 
 **Which Indian districts are most ready for rooftop solar?**
 
-This project turns satellite maps into a simple table with **one row for every district in India (790)**. For each district, it gives two scores:
+This project turns satellite maps into a simple table with **one row for every district in India (790)**. For each district, it answers three questions:
 
-* **Solar score:** how much electricity solar panels would make there
-* **Night lights score:** how bright the district is at night, a sign of how many people, homes and businesses use electricity
+* **Solar score:** how much electricity would solar panels make there?
+* **Night lights score:** how bright is the district at night? A sign of how many people, homes and businesses use electricity.
+* **Buildings:** how many buildings are there, and how much roof space do they roughly offer?
 
 Built by the **Duke Alternative Data Lab** with **EkStep's Data DHARA** team, for India's **PM Surya Ghar** rooftop solar scheme. The table is designed to go into the **DHARA Toolkit**, which only accepts tables, not satellite images.
 
@@ -21,18 +22,22 @@ Built by the **Duke Alternative Data Lab** with **EkStep's Data DHARA** team, fo
 
 ### Example row (rounded)
 
-| dist_lgd | district_name | state_name | status | Solar score | Night lights score |
-|---|---|---|---|---|---|
-| 744 | Anakapalli | Andhra Pradesh | exact | 4.14 | 1.84 |
+| dist_lgd | district_name | state_name | status | Solar score | Night lights score | Buildings | Building footprint (sq km) |
+|---|---|---|---|---|---|---|---|
+| 744 | Anakapalli | Andhra Pradesh | exact | 4.14 | 1.84 | 410,018 | 35.5 |
 
-**How to read it:** in Anakapalli, a 1 kW solar setup makes about **4.1 units of electricity a day** (about 1,510 a year). Its night lights score of **1.84** means it's a moderately lit district: towns and villages rather than a big city. For comparison, New Delhi is about 65.
+**How to read it:** in Anakapalli, a 1 kW solar setup makes about **4.1 units of electricity a day** (about 1,510 a year). Its night lights score of **1.84** means it's a moderately lit district: towns and villages rather than a big city. For comparison, New Delhi is about 65. It has about **410,000 buildings** covering about **35 sq km** of ground, or about 100 buildings per sq km.
 
-### The two columns that matter most
+### The columns that matter most
 
 | Column | What it means | Range across India |
 |---|---|---|
 | `pvout_daily_kwh_per_kwp` | **Solar score.** Average daily electricity from 1 kW of solar panels (kWh) | 2.99 (Kurung Kumey, Arunachal Pradesh) to 4.83 (Lahaul and Spiti, Himachal Pradesh) |
 | `ntl_mean_12m` | **Night lights score.** Average night-time brightness over 12 months | 0.03 (Saitual, Mizoram) to 65.2 (New Delhi) |
+| `bldg_footprint_area_km2` | **Roof space (rough).** Total ground covered by buildings, in sq km | 0.08 (Niuland, Nagaland) to 257 (Pune) |
+| `bldg_per_km2` | **How built-up.** Buildings per sq km | 0.4 (Dibang Valley, Arunachal Pradesh) to 2,124 (Hyderabad) |
+
+The building columns all start with `bldg_` and come from Google Open Buildings V3, counting buildings Google was at least 75% confident about.
 
 Most other columns are quality checks that show how much data went into each score.
 
@@ -57,7 +62,7 @@ SuryaGhar/
 ├── building_footprints/       ← building counts and footprint area per district (Google Open Buildings)
 └── outputs/
     ├── final/                 ← the finished tables
-    │   ├── suryaghar_district_features.csv           (main table)
+    │   ├── suryaghar_district_features.csv           (main table: solar, night lights, buildings)
     │   ├── suryaghar_nightlights_district_month.csv  (night lights by month)
     │   ├── data_dictionary.csv                       (what each column means)
     │   └── lgd_districts_2026-11-28.csv              (official district list we matched to)
@@ -84,7 +89,8 @@ The raw satellite files (about 12 GB) are too large for GitHub. They're stored i
 
 1. **Night lights:** joined NASA's 16 map pieces covering India into one map per month, removed cloudy and poor-quality spots, and averaged the brightness of every square inside each district. Then averaged the 12 months.
 2. **Solar:** took the Global Solar Atlas values for every ~0.9 km square inside each district and averaged them. We did not recalculate solar output ourselves.
-3. **Matched to today's official district list:** folded districts that no longer exist back into their parents, added new districts, and used official names and codes.
+3. **Buildings:** counted Google Open Buildings detections inside each district and added up their footprint area (details in [`building_footprints/README.md`](building_footprints/README.md)).
+4. **Matched to today's official district list:** folded districts that no longer exist back into their parents, added new districts, and used official names and codes.
 
 **Full details, choices and checks:** [`DATA_PROCESSING.md`](DATA_PROCESSING.md)
 
@@ -96,6 +102,9 @@ The raw satellite files (about 12 GB) are too large for GitHub. They're stored i
 * **Darkest at night:** remote hill districts such as Saitual, Leh, Anjaw, Lahaul and Spiti
 * **Sunniest:** Lahaul and Spiti, and western Rajasthan (Jodhpur, Phalodi, Balotra, Pali)
 * **Least sunny:** Arunachal Pradesh (Kurung Kumey, Kra Daadi, Shi Yomi)
+* **Most built-up:** Hyderabad, Kolkata, Chennai and Delhi
+* **Most roof space in total:** Pune, Bengaluru Urban, Jaipur, Nashik, Ahmedabad
+* **Cross-check:** districts with more buildings per sq km are also brighter at night (correlation 0.89). The two datasets come from different sources, so this agreement supports both.
 
 ---
 
@@ -105,14 +114,18 @@ The raw satellite files (about 12 GB) are too large for GitHub. They're stored i
 * **Delhi was reorganised**, so Delhi rows use the older layout.
 * **Night lights aren't adjusted for population.** A small, crowded city district will score high.
 * **The solar score is a long-term average**, not specific to these 12 months.
-* **Building data isn't in the main table yet.** Building counts and footprint area for all districts (from Google Open Buildings, since ISRO's VEDAS covers only 3 cities) are in `building_footprints/`, ready to be joined by `dist_lgd`. Footprint area is a first estimate of roof space, not usable roof area.
+* **Building footprint is not usable roof area.** It's a first estimate of roof space. It doesn't account for shade, roof shape or water tanks, and it counts homes, shops and factories alike.
+* **The building data is older.** Google's model ran in May 2023 on images of varying dates, while night lights are Nov 2025 to Oct 2026. That's fine for comparing districts, but not for exact current counts.
+* **The 75% confidence cut-off matters.** At 65%, Google finds about 515 million buildings instead of 292 million. All four cut-offs are in `building_footprints/`.
+* **Leh Ladakh and South Andamans** may be missing some buildings (`bldg_coverage_status` = catalog_gap).
 * **Night lights work as a signal in India**, where most places light up at night. They may be less useful in places that limit outdoor lighting.
 
 ---
 
 ## Next steps
 
-* Join the **building footprint columns** from `building_footprints/` into the main table
+* Agree on the **building confidence cut-off** (currently 75%)
+* Estimate **rooftop solar potential** per district (roof space × solar score)
 * Put the main table through the **DHARA Toolkit** and check how well it matches district codes
 * **Check the numbers** against independent district data, such as population or income
 
@@ -142,6 +155,7 @@ python scripts/nightlights_to_districts.py
 python scripts/solar_to_districts.py
 python scripts/check_lgd.py
 python scripts/build_final.py
+python scripts/add_building_footprints.py   # adds the building columns
 ```
 
 The `check_*.py` scripts are optional checks. `check_lgd.py` downloads the official district list as of the day you run it, so results can change if districts change.

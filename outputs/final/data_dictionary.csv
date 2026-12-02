@@ -12,4 +12,11 @@ ntl_avg_pct_good_quality,Average share of usable pixels with quality flag 0 (goo
 pvout_daily_kwh_per_kwp,"Global Solar Atlas v2.13 PVOUT: long-term average daily output of 1 kWp of PV, district average"
 pvout_yearly_kwh_per_kwp,pvout_daily_kwh_per_kwp x 365
 pvout_daily_min / max,Lowest and highest pixel values in the district
-"solar_pixels_total / valid, solar_pct_valid",Pixel counts for the solar layer (each square is about 0.9 km across, roughly 0.8 sq km)
+"solar_pixels_total / valid, solar_pct_valid","Pixel counts for the solar layer (each square is about 0.9 km across, roughly 0.8 sq km)"
+district_area_km2,"Full area of the district boundary in sq km (holes excluded; folded districts use the combined area). Calculated in the building footprints work, building_footprints/"
+bldg_count,"Google Open Buildings V3: number of buildings detected with confidence 0.75 or higher whose centre falls in the district. Imagery of varying dates, model run May 2023"
+bldg_footprint_area_km2,"Total ground area covered by those buildings, in sq km. A first estimate of roof space, not usable roof area"
+bldg_per_km2,"Buildings per sq km of district area (bldg_count / district_area_km2): how built-up the district is"
+bldg_mean_area_m2,"Average building size in sq m (footprint area / building count)"
+bldg_confidence_threshold,"Google detection score cut-off used for the building columns (0.75). Other cut-offs (0.65, 0.70, 0.85) are in building_footprints/"
+bldg_coverage_status,"published_tiles_scanned = all Google data for the district was read; catalog_gap = part of the district may fall in a Google tile that was not published, so counts may be low (Leh Ladakh, South Andamans); no_boundary = no district boundary yet"
