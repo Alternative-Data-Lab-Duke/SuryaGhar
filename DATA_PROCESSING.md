@@ -47,7 +47,7 @@ Step 5  Check & save         Sense checks, final tables, data dictionary
 
 * **Source:** NASA Black Marble, product **VNP46A3** (monthly), Collection 2, from NASA's LAADS DAAC website.
 * **What it shows:** how bright each spot on Earth is at night, measured by the VIIRS sensor on the Suomi NPP satellite.
-* **Detail:** each square (pixel) is about **500 m × 500 m**.
+* **Detail:** each square (pixel) is 15 arc-seconds, about **450 m across** (roughly 0.2 sq km).
 * **Units:** nanowatts per square centimetre per steradian (nW/cm²/sr). In practice, a bigger number means brighter.
 * **Period:** 12 months, **Nov 2025 to Oct 2026**.
 * **Files:** 192 (16 per month × 12 months), about 12 GB.
@@ -84,7 +84,7 @@ Squares with the "missing" value (-999.9) were also removed.
 
 Instead of cutting the map up 783 times, we **coloured in** the district borders on a copy of the same 9,600 × 9,600 grid, so every square knows which district it belongs to. This only has to be done once and is reused for all 12 months. No borders were drawn by hand: the official border file was applied by code.
 
-**Rule:** a square belongs to the district its **centre** falls in. At 500 m, squares on a border make very little difference to the result. Every district got at least one square.
+**Rule:** a square belongs to the district its **centre** falls in. At this size, squares on a border make very little difference to the result. Every district got at least one square.
 
 ### 2f. District numbers for each month
 
@@ -132,7 +132,7 @@ We had first downloaded **Nov 2026**, but it had only **0.5 passes** per square.
 
 * **Source:** Global Solar Atlas v2.13, **PVOUT** layer, World file (GeoTIFF).
 * **What it shows:** how much electricity a **1 kW solar setup** would produce each day, as a long-term average. "kWp" (kilowatt-peak) is the standard way panel size is rated.
-* **Detail:** each square is about **1 km × 1 km**.
+* **Detail:** each square is 30 arc-seconds, about **0.9 km across** (roughly **0.8 sq km**, a little less in the north of India and a little more in the south).
 * **Units:** kWh per kWp per day.
 * **Why the World file:** the India-only file hasn't been updated recently. The World file includes data up to 2025.
 
@@ -155,7 +155,7 @@ Same method as night lights: colour in the districts on the same grid, then for 
 | `pvout_daily_kwh_per_kwp` | Average of **all** squares in the district. **Not** one sample point, and **not** the midpoint of min and max. |
 | `pvout_yearly_kwh_per_kwp` | Daily × 365 |
 | `pvout_daily_min` / `max` | The least and most sunny squares in the district |
-| `solar_pixels_total` | How many ~1 km squares fall in the district. This is roughly the district's area in sq km. |
+| `solar_pixels_total` | How many solar squares fall in the district. Each square is about 0.8 sq km, so this is **not** the district's area in sq km. For the exact area, use `district_area_km2` in the building footprints table. |
 | `solar_pixels_valid` | How many of those squares have solar data |
 | `solar_pct_valid` | Valid ÷ total × 100 (100% for every district) |
 

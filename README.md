@@ -54,6 +54,7 @@ SuryaGhar/
 ├── DATA_PROCESSING.md         ← full step-by-step method
 ├── requirements.txt           ← Python packages needed
 ├── scripts/                   ← all the code
+├── building_footprints/       ← building counts and footprint area per district (Google Open Buildings)
 └── outputs/
     ├── final/                 ← the finished tables
     │   ├── suryaghar_district_features.csv           (main table)
@@ -69,9 +70,10 @@ SuryaGhar/
 
 | Data | What it is | Period | License |
 |---|---|---|---|
-| **NASA Black Marble (VNP46A3)** | Monthly satellite photos of India at night, about 500 m detail | Nov 2025 to Oct 2026 | NASA open data |
-| **Global Solar Atlas v2.13 (PVOUT)** | Solar electricity potential for every ~1 km square, from the World Bank and Solargis | Long-term average up to 2025 | CC BY 4.0 + Global Solar Atlas terms |
+| **NASA Black Marble (VNP46A3)** | Monthly satellite photos of India at night, about 450 m detail | Nov 2025 to Oct 2026 | NASA open data |
+| **Global Solar Atlas v2.13 (PVOUT)** | Solar electricity potential for every ~0.9 km square, from the World Bank and Solargis | Long-term average up to 2025 | CC BY 4.0 + Global Solar Atlas terms |
 | **District boundaries (LGD_Districts)** | Official district borders with LGD codes, from Bharatmaps (NIC), archived at [ramSeraph/indian_admin_boundaries](https://github.com/ramSeraph/indian_admin_boundaries) | Around 2023 to 2024 | CC0 (credit DataMeet and the government source) |
+| **Google Open Buildings V3** | Outlines of buildings detected from satellite images, summarised per district in `building_footprints/` | Model run May 2023, imagery of varying dates | CC BY 4.0 |
 | **LGD district list** | The government's current official list of districts and codes, from [ramseraph.github.io/opendata/lgd](https://ramseraph.github.io/opendata/lgd) | 28 Nov 2026 | Government open data |
 
 The raw satellite files (about 12 GB) are too large for GitHub. They're stored in the Data DHARA Google Drive folder **"Surya Ghar raw data"**.
@@ -81,7 +83,7 @@ The raw satellite files (about 12 GB) are too large for GitHub. They're stored i
 ## How it was made (short version)
 
 1. **Night lights:** joined NASA's 16 map pieces covering India into one map per month, removed cloudy and poor-quality spots, and averaged the brightness of every square inside each district. Then averaged the 12 months.
-2. **Solar:** took the Global Solar Atlas values for every ~1 km square inside each district and averaged them. We did not recalculate solar output ourselves.
+2. **Solar:** took the Global Solar Atlas values for every ~0.9 km square inside each district and averaged them. We did not recalculate solar output ourselves.
 3. **Matched to today's official district list:** folded districts that no longer exist back into their parents, added new districts, and used official names and codes.
 
 **Full details, choices and checks:** [`DATA_PROCESSING.md`](DATA_PROCESSING.md)
@@ -103,14 +105,14 @@ The raw satellite files (about 12 GB) are too large for GitHub. They're stored i
 * **Delhi was reorganised**, so Delhi rows use the older layout.
 * **Night lights aren't adjusted for population.** A small, crowded city district will score high.
 * **The solar score is a long-term average**, not specific to these 12 months.
-* **Rooftop data isn't included yet.** ISRO's VEDAS covers only 3 cities. Google Open Buildings is being tested as a national option.
+* **Building data isn't in the main table yet.** Building counts and footprint area for all districts (from Google Open Buildings, since ISRO's VEDAS covers only 3 cities) are in `building_footprints/`, ready to be joined by `dist_lgd`. Footprint area is a first estimate of roof space, not usable roof area.
 * **Night lights work as a signal in India**, where most places light up at night. They may be less useful in places that limit outdoor lighting.
 
 ---
 
 ## Next steps
 
-* Add **building and rooftop data** from Google Open Buildings
+* Join the **building footprint columns** from `building_footprints/` into the main table
 * Put the main table through the **DHARA Toolkit** and check how well it matches district codes
 * **Check the numbers** against independent district data, such as population or income
 
@@ -162,4 +164,5 @@ The `check_*.py` scripts are optional checks. `check_lgd.py` downloads the offic
 * NASA Black Marble (VNP46A3), distributed by NASA LAADS DAAC
 * Global Solar Atlas 2.0, developed and operated by Solargis s.r.o. on behalf of the World Bank Group, using Solargis data, with funding from the Energy Sector Management Assistance Program (ESMAP)
 * District boundaries: Bharatmaps / NIC, via DataMeet and ramSeraph
+* Building footprints: Google Research, Open Buildings V3 (CC BY 4.0)
 * LGD district list: Local Government Directory, Government of India
