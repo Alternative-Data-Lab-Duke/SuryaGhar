@@ -1,0 +1,94 @@
+[
+  {
+    "code": 86,
+    "sourceCodes": [
+      86,
+      781
+    ],
+    "summedAreaKm2": 7937.552476903027,
+    "unionAreaKm2": 7937.552490530524,
+    "differenceKm2": -0.000013627496628032532
+  },
+  {
+    "code": 92,
+    "sourceCodes": [
+      92,
+      780
+    ],
+    "summedAreaKm2": 10125.37028051582,
+    "unionAreaKm2": 10125.370283955768,
+    "differenceKm2": -0.0000034399490687064826
+  },
+  {
+    "code": 100,
+    "sourceCodes": [
+      100,
+      776
+    ],
+    "summedAreaKm2": 15097.822550839264,
+    "unionAreaKm2": 15097.822578108782,
+    "differenceKm2": -0.000027269517886452377
+  },
+  {
+    "code": 102,
+    "sourceCodes": [
+      102,
+      769,
+      783
+    ],
+    "summedAreaKm2": 9860.96360610867,
+    "unionAreaKm2": 9860.963618450809,
+    "differenceKm2": -0.000012342139598331414
+  },
+  {
+    "code": 104,
+    "sourceCodes": [
+      104,
+      779
+    ],
+    "summedAreaKm2": 15508.648048945877,
+    "unionAreaKm2": 10665.339551907759,
+    "differenceKm2": 4843.308497038119
+  },
+  {
+    "code": 107,
+    "sourceCodes": [
+      107,
+      778
+    ],
+    "summedAreaKm2": 13301.004740736369,
+    "unionAreaKm2": 13301.004722971491,
+    "differenceKm2": 0.000017764878066373058
+  },
+  {
+    "code": 113,
+    "sourceCodes": [
+      113,
+      771
+    ],
+    "summedAreaKm2": 6227.224257471946,
+    "unionAreaKm2": 6227.22427224741,
+    "differenceKm2": -0.000014775464478589129
+  },
+  {
+    "code": 114,
+    "sourceCodes": [
+      114,
+      773
+    ],
+    "summedAreaKm2": 8997.287398779094,
+    "unionAreaKm2": 8997.287397734548,
+    "differenceKm2": 0.0000010445455700391904
+  },
+  {
+    "code": 600,
+    "sourceCodes": [
+      600,
+      599,
+      601
+    ],
+    "summedAreaKm2": 346.67171592854186,
+    "unionAreaKm2": 346.67170519425264,
+    "differenceKm2": 0.000010734289219271886
+  }
+]
