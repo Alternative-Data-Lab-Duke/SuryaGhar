@@ -1,5 +1,7 @@
 field,unit,definition
 dist_lgd,LGD code,Join key. The current-LGD files use the project's 790-code snapshot. The raw-boundary file uses the 783 positive codes in the Bharatmaps boundary archive.
+district_name,text,Official LGD district name from the team's pinned LGD list (28 Nov 2026). Current-LGD files only.
+state_name,text,Official LGD state or union territory name from the team's pinned LGD list (28 Nov 2026). Current-LGD files only.
 district_name_boundary_file,text,District name supplied by the boundary archive.
 state_name_boundary_file,text,State or union territory name supplied by the boundary archive.
 team_boundary_status,text,Boundary status from the team's pinned table. Values are exact or approximate or no data. This describes district geometry alignment.

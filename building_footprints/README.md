@@ -17,7 +17,7 @@ All four cutoffs have positive detections in the same 771 current districts. Cou
 
 | File | Use |
 |---|---|
-| `district_footprints_current_lgd_075.csv` | Join 790 rows on `dist_lgd` to the team's district table. Contains count, footprint area, density, mean footprint, and the threshold. |
+| `district_footprints_current_lgd_075.csv` | Join 790 rows on `dist_lgd` to the team's district table. Contains the official LGD district and state names, count, footprint area, density, mean footprint, and the threshold. |
 | `district_footprints_current_lgd_all_cutoffs.csv` | Explore all four cutoffs with 3,160 rows. The key is `dist_lgd` plus `confidence_threshold`. |
 | `district_footprints_boundary_codes_all_cutoffs.csv` | Inspect 783 original boundary codes at all four cutoffs. Includes the raw codes superseded by the team crosswalk. |
 | `lgd_boundary_crosswalk.csv` | Trace each source code to its current code, exclusion, or missing geometry. |
@@ -40,4 +40,4 @@ All four cutoffs have positive detections in the same 771 current districts. Cou
 
 Google's point files contain each detected polygon's centroid, area, and score. Each centroid was assigned to a district polygon before aggregating counts and footprint areas. The geographic denominator is the full district polygon area, with holes excluded. Footprint area is a district-scale proxy for roof space. Building usage, shade, roof structure, and installation suitability were outside this phase. [Google data format](https://sites.research.google/gr/open-buildings/#open-buildings-data-format)
 
-Building detections are credited to Google Research's **Open Buildings V3** under **CC BY 4.0**. The S2 point objects are pinned by generation in the tile audit. District shapes are from **LGD/Bharatmaps**, as distributed by the public boundary archive. The project table and fold rules are pinned to commit `3a4376fddc8772ae95bbe857614cee50cd7f066e`. [Google license and attribution](https://sites.research.google/gr/open-buildings/#open-buildings-faq) · [Boundary archive](https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/districts) · [Team methods](https://github.com/Alternative-Data-Lab-Duke/SuryaGhar/blob/main/METHODS.md)
+Building detections are credited to Google Research's **Open Buildings V3** under **CC BY 4.0**. The S2 point objects are pinned by generation in the tile audit. District shapes are from **LGD/Bharatmaps**, as distributed by the public boundary archive. The project table and fold rules are pinned to commit `3a4376fddc8772ae95bbe857614cee50cd7f066e`. [Google license and attribution](https://sites.research.google/gr/open-buildings/#open-buildings-faq) · [Boundary archive](https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/districts) · [Team methods](https://github.com/Alternative-Data-Lab-Duke/SuryaGhar/blob/main/DATA_PROCESSING.md)

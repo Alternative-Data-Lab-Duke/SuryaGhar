@@ -14,6 +14,31 @@ const snapshot = '3a4376fddc8772ae95bbe857614cee50cd7f066e';
 // Membership, omissions and statuses were checked against the pinned team's CSV.
 const currentCodes = Array.from({ length: 802 }, (_, i) => i + 1).filter(code => !folds.has(code) && code !== excluded);
 
+// Official LGD district and state names, from the team's pinned LGD list (28 Nov 2026).
+function parseCsvLine(line) {
+  const cells = []; let cell = ''; let quoted = false;
+  for (let i = 0; i < line.length; i++) {
+    const ch = line[i];
+    if (quoted) {
+      if (ch === '"' && line[i + 1] === '"') { cell += '"'; i++; }
+      else if (ch === '"') quoted = false;
+      else cell += ch;
+    } else if (ch === '"') quoted = true;
+    else if (ch === ',') { cells.push(cell); cell = ''; }
+    else cell += ch;
+  }
+  cells.push(cell);
+  return cells;
+}
+const lgdLines = readFileSync(local('../../../outputs/final/lgd_districts_2026-11-28.csv'), 'utf8').trim().split(/\r?\n/);
+const lgdHeader = parseCsvLine(lgdLines[0]);
+const lgdNames = new Map(lgdLines.slice(1).map(line => {
+  const cells = parseCsvLine(line);
+  const field = name => cells[lgdHeader.indexOf(name)];
+  return [Number(field('district_code')), { district: field('district_name'), state: field('state_name') }];
+}));
+assert.equal(lgdNames.size, 790, 'LGD name list should have 790 districts');
+
 const catalog = source('tile_catalog.json');
 const audit = source('absent_tile_audit.json');
 const districts = source('district_metadata.json');
@@ -99,15 +124,17 @@ function measures(group, index) {
 const columns = ['district_area_km2', 'building_count', 'building_footprint_area_km2', 'buildings_per_km2', 'mean_building_area_m2',
   'confidence_threshold', 'footprint_coverage_status', 'published_tiles_processed', 'possibly_intersecting_unlisted_tiles'];
 const rawColumns = ['dist_lgd', 'district_name_boundary_file', 'state_name_boundary_file', ...columns];
-const joinColumns = ['dist_lgd', 'team_boundary_status', 'source_boundary_codes', ...columns];
+const joinColumns = ['dist_lgd', 'district_name', 'state_name', 'team_boundary_status', 'source_boundary_codes', ...columns];
 const rawRows = [...raw].flatMap(([code, r]) => cutoffs.map((_, i) => [code, r.name, r.state, ...measures(combine([r]), i)]));
 const aligned = [...grouped].map(([code, inputs]) => ({
   code, inputs, status: absentBoundaries.has(code) ? 'no data' : approximateBoundaries.has(code) ? 'approximate' : 'exact', group: combine(inputs, code)
 }));
-const joinRows = aligned.flatMap(({ code, status, inputs, group }) => cutoffs.map((_, i) => [code, status, inputs.map(r => r.code).sort((a, b) => a - b).join('|'), ...measures(group, i)]));
+const nameFor = code => { const n = lgdNames.get(code); assert(n, `No LGD name for ${code}`); return n; };
+const joinRows = aligned.flatMap(({ code, status, inputs, group }) => cutoffs.map((_, i) => [code, nameFor(code).district, nameFor(code).state, status, inputs.map(r => r.code).sort((a, b) => a - b).join('|'), ...measures(group, i)]));
 const cutoffColumn = columns.indexOf('confidence_threshold');
-const primary = rows => rows.filter(r => r[3 + cutoffColumn] === '0.75');
-assert.equal(primary(rawRows).length, 783);
+const primaryRaw = rows => rows.filter(r => r[3 + cutoffColumn] === '0.75');
+const primary = rows => rows.filter(r => r[5 + cutoffColumn] === '0.75');
+assert.equal(primaryRaw(rawRows).length, 783);
 assert.equal(primary(joinRows).length, 790);
 
 function csv(filename, headers, rows) {
