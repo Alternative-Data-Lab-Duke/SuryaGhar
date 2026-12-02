@@ -1,0 +1,803 @@
+source_boundary_lgd,current_dist_lgd,source_boundary_name,source_state_name,mapping
+1,1,Anantnag,JAMMU & KASHMIR,direct
+2,2,Budgam,JAMMU & KASHMIR,direct
+3,3,Baramulla,JAMMU & KASHMIR,direct
+4,4,Doda,JAMMU & KASHMIR,direct
+5,5,Jammu,JAMMU & KASHMIR,direct
+6,6,Kargil,LADAKH,direct
+7,7,Kathua,JAMMU & KASHMIR,direct
+8,8,Kupwara,JAMMU & KASHMIR,direct
+9,9,Leh Ladakh,LADAKH,direct
+10,10,Poonch,JAMMU & KASHMIR,direct
+11,11,Pulwama,JAMMU & KASHMIR,direct
+12,12,Rajouri,JAMMU & KASHMIR,direct
+13,13,Srinagar,JAMMU & KASHMIR,direct
+14,14,Udhampur,JAMMU & KASHMIR,direct
+15,15,Bilaspur,HIMACHAL PRADESH,direct
+16,16,Chamba,HIMACHAL PRADESH,direct
+17,17,Hamirpur,HIMACHAL PRADESH,direct
+18,18,Kangra,HIMACHAL PRADESH,direct
+19,19,Kinnaur,HIMACHAL PRADESH,direct
+20,20,Kullu,HIMACHAL PRADESH,direct
+21,21,Lahul And Spiti,HIMACHAL PRADESH,direct
+22,22,Mandi,HIMACHAL PRADESH,direct
+23,23,Shimla,HIMACHAL PRADESH,direct
+24,24,Sirmaur,HIMACHAL PRADESH,direct
+25,25,Solan,HIMACHAL PRADESH,direct
+26,26,Una,HIMACHAL PRADESH,direct
+27,27,Amritsar,PUNJAB,direct
+28,28,Bathinda,PUNJAB,direct
+29,29,Faridkot,PUNJAB,direct
+30,30,Fatehgarh Sahib,PUNJAB,direct
+31,31,Ferozepur,PUNJAB,direct
+32,32,Gurdaspur,PUNJAB,direct
+33,33,Hoshiarpur,PUNJAB,direct
+34,34,Jalandhar,PUNJAB,direct
+35,35,Kapurthala,PUNJAB,direct
+36,36,Ludhiana,PUNJAB,direct
+37,37,Mansa,PUNJAB,direct
+38,38,Moga,PUNJAB,direct
+39,39,Sri Muktsar Sahib,PUNJAB,direct
+40,40,Shahid Bhagat Singh Nagar,PUNJAB,direct
+41,41,Patiala,PUNJAB,direct
+42,42,Rupnagar,PUNJAB,direct
+43,43,Sangrur,PUNJAB,direct
+44,44,Chandigarh,CHANDIGARH,direct
+45,45,Almora,UTTARAKHAND,direct
+46,46,Bageshwar,UTTARAKHAND,direct
+47,47,Chamoli,UTTARAKHAND,direct
+48,48,Champawat,UTTARAKHAND,direct
+49,49,Dehradun,UTTARAKHAND,direct
+50,50,Haridwar,UTTARAKHAND,direct
+51,51,Nainital,UTTARAKHAND,direct
+52,52,Pauri Garhwal,UTTARAKHAND,direct
+53,53,Pithoragarh,UTTARAKHAND,direct
+54,54,Rudra Prayag,UTTARAKHAND,direct
+55,55,Tehri Garhwal,UTTARAKHAND,direct
+56,56,Udam Singh Nagar,UTTARAKHAND,direct
+57,57,Uttar Kashi,UTTARAKHAND,direct
+58,58,Ambala,HARYANA,direct
+59,59,Bhiwani,HARYANA,direct
+60,60,Faridabad,HARYANA,direct
+61,61,Fatehabad,HARYANA,direct
+62,62,Gurugram,HARYANA,direct
+63,63,Hisar,HARYANA,direct
+64,64,Jhajjar,HARYANA,direct
+65,65,Jind,HARYANA,direct
+66,66,Kaithal,HARYANA,direct
+67,67,Karnal,HARYANA,direct
+68,68,Kurukshetra,HARYANA,direct
+69,69,Mahendragarh,HARYANA,direct
+70,70,Panchkula,HARYANA,direct
+71,71,Panipat,HARYANA,direct
+72,72,Rewari,HARYANA,direct
+73,73,Rohtak,HARYANA,direct
+74,74,Sirsa,HARYANA,direct
+75,75,Sonipat,HARYANA,direct
+76,76,Yamunanagar,HARYANA,direct
+77,77,Central,DELHI,direct
+78,78,East,DELHI,direct
+79,79,New Delhi,DELHI,direct
+80,80,North,DELHI,direct
+81,81,North East,DELHI,direct
+82,82,North West,DELHI,direct
+83,83,South,DELHI,direct
+84,84,South West,DELHI,direct
+85,85,West,DELHI,direct
+86,86,Ajmer,RAJASTHAN,direct
+87,87,Alwar,RAJASTHAN,direct
+88,88,Banswara,RAJASTHAN,direct
+89,89,Baran,RAJASTHAN,direct
+90,90,Barmer,RAJASTHAN,direct
+91,91,Bharatpur,RAJASTHAN,direct
+92,92,Bhilwara,RAJASTHAN,direct
+93,93,Bikaner,RAJASTHAN,direct
+94,94,Bundi,RAJASTHAN,direct
+95,95,Chittorgarh,RAJASTHAN,direct
+96,96,Churu,RAJASTHAN,direct
+97,97,Dausa,RAJASTHAN,direct
+98,98,Dholpur,RAJASTHAN,direct
+99,99,Dungarpur,RAJASTHAN,direct
+100,100,Ganganagar,RAJASTHAN,direct
+101,101,Hanumangarh,RAJASTHAN,direct
+102,102,Jaipur,RAJASTHAN,direct
+103,103,Jaisalmer,RAJASTHAN,direct
+104,104,Jalore,RAJASTHAN,direct
+105,105,Jhalawar,RAJASTHAN,direct
+106,106,Jhunjhunu,RAJASTHAN,direct
+107,107,Jodhpur,RAJASTHAN,direct
+108,108,Karauli,RAJASTHAN,direct
+109,109,Kota,RAJASTHAN,direct
+110,110,Nagaur,RAJASTHAN,direct
+111,111,Pali,RAJASTHAN,direct
+112,112,Rajsamand,RAJASTHAN,direct
+113,113,Sawai Madhopur,RAJASTHAN,direct
+114,114,Sikar,RAJASTHAN,direct
+115,115,Sirohi,RAJASTHAN,direct
+116,116,Tonk,RAJASTHAN,direct
+117,117,Udaipur,RAJASTHAN,direct
+118,118,Agra,UTTAR PRADESH,direct
+119,119,Aligarh,UTTAR PRADESH,direct
+120,120,Prayagraj,UTTAR PRADESH,direct
+121,121,Ambedkar Nagar,UTTAR PRADESH,direct
+122,122,Auraiya,UTTAR PRADESH,direct
+123,123,Azamgarh,UTTAR PRADESH,direct
+124,124,Baghpat,UTTAR PRADESH,direct
+125,125,Bahraich,UTTAR PRADESH,direct
+126,126,Ballia,UTTAR PRADESH,direct
+127,127,Balrampur,UTTAR PRADESH,direct
+128,128,Banda,UTTAR PRADESH,direct
+129,129,Barabanki,UTTAR PRADESH,direct
+130,130,Bareilly,UTTAR PRADESH,direct
+131,131,Basti,UTTAR PRADESH,direct
+132,132,Bijnor,UTTAR PRADESH,direct
+133,133,Budaun,UTTAR PRADESH,direct
+134,134,Bulandshahr,UTTAR PRADESH,direct
+135,135,Chandauli,UTTAR PRADESH,direct
+136,136,Chitrakoot,UTTAR PRADESH,direct
+137,137,Deoria,UTTAR PRADESH,direct
+138,138,Etah,UTTAR PRADESH,direct
+139,139,Etawah,UTTAR PRADESH,direct
+140,140,Ayodhya,UTTAR PRADESH,direct
+141,141,Farrukhabad,UTTAR PRADESH,direct
+142,142,Fatehpur,UTTAR PRADESH,direct
+143,143,Firozabad,UTTAR PRADESH,direct
+144,144,Gautam Buddha Nagar,UTTAR PRADESH,direct
+145,145,Ghaziabad,UTTAR PRADESH,direct
+146,146,Ghazipur,UTTAR PRADESH,direct
+147,147,Gonda,UTTAR PRADESH,direct
+148,148,Gorakhpur,UTTAR PRADESH,direct
+149,149,Hamirpur,UTTAR PRADESH,direct
+150,150,Hardoi,UTTAR PRADESH,direct
+151,151,Jalaun,UTTAR PRADESH,direct
+152,152,Jaunpur,UTTAR PRADESH,direct
+153,153,Jhansi,UTTAR PRADESH,direct
+154,154,Amroha,UTTAR PRADESH,direct
+155,155,Kannauj,UTTAR PRADESH,direct
+156,156,Kanpur Dehat,UTTAR PRADESH,direct
+157,157,Kanpur Nagar,UTTAR PRADESH,direct
+158,158,Kaushambi,UTTAR PRADESH,direct
+159,159,Kheri,UTTAR PRADESH,direct
+160,160,Kushi Nagar,UTTAR PRADESH,direct
+161,161,Lalitpur,UTTAR PRADESH,direct
+162,162,Lucknow,UTTAR PRADESH,direct
+163,163,Hathras,UTTAR PRADESH,direct
+164,164,Maharajganj,UTTAR PRADESH,direct
+165,165,Mahoba,UTTAR PRADESH,direct
+166,166,Mainpuri,UTTAR PRADESH,direct
+167,167,Mathura,UTTAR PRADESH,direct
+168,168,Mau,UTTAR PRADESH,direct
+169,169,Meerut,UTTAR PRADESH,direct
+170,170,Mirzapur,UTTAR PRADESH,direct
+171,171,Moradabad,UTTAR PRADESH,direct
+172,172,Muzaffarnagar,UTTAR PRADESH,direct
+173,173,Pilibhit,UTTAR PRADESH,direct
+174,174,Pratapgarh,UTTAR PRADESH,direct
+175,175,Rae Bareli,UTTAR PRADESH,direct
+176,176,Rampur,UTTAR PRADESH,direct
+177,177,Saharanpur,UTTAR PRADESH,direct
+178,178,Sant Kabeer Nagar,UTTAR PRADESH,direct
+179,179,Bhadohi,UTTAR PRADESH,direct
+180,180,Shahjahanpur,UTTAR PRADESH,direct
+181,181,Shravasti,UTTAR PRADESH,direct
+182,182,Siddharth Nagar,UTTAR PRADESH,direct
+183,183,Sitapur,UTTAR PRADESH,direct
+184,184,Sonbhadra,UTTAR PRADESH,direct
+185,185,Sultanpur,UTTAR PRADESH,direct
+186,186,Unnao,UTTAR PRADESH,direct
+187,187,Varanasi,UTTAR PRADESH,direct
+188,188,Araria,BIHAR,direct
+189,189,Aurangabad,BIHAR,direct
+190,190,Banka,BIHAR,direct
+191,191,Begusarai,BIHAR,direct
+192,192,Bhagalpur,BIHAR,direct
+193,193,Bhojpur,BIHAR,direct
+194,194,Buxar,BIHAR,direct
+195,195,Darbhanga,BIHAR,direct
+196,196,Gaya,BIHAR,direct
+197,197,Gopalganj,BIHAR,direct
+198,198,Jamui,BIHAR,direct
+199,199,Jehanabad,BIHAR,direct
+200,200,Kaimur (Bhabua),BIHAR,direct
+201,201,Katihar,BIHAR,direct
+202,202,Khagaria,BIHAR,direct
+203,203,Kishanganj,BIHAR,direct
+204,204,Lakhisarai,BIHAR,direct
+205,205,Madhepura,BIHAR,direct
+206,206,Madhubani,BIHAR,direct
+207,207,Munger,BIHAR,direct
+208,208,Muzaffarpur,BIHAR,direct
+209,209,Nalanda,BIHAR,direct
+210,210,Nawada,BIHAR,direct
+211,211,Pashchim Champaran,BIHAR,direct
+212,212,Patna,BIHAR,direct
+213,213,Purbi Champaran,BIHAR,direct
+214,214,Purnia,BIHAR,direct
+215,215,Rohtas,BIHAR,direct
+216,216,Saharsa,BIHAR,direct
+217,217,Samastipur,BIHAR,direct
+218,218,Saran,BIHAR,direct
+219,219,Sheikhpura,BIHAR,direct
+220,220,Sheohar,BIHAR,direct
+221,221,Sitamarhi,BIHAR,direct
+222,222,Siwan,BIHAR,direct
+223,223,Supaul,BIHAR,direct
+224,224,Vaishali,BIHAR,direct
+225,225,Gangtok,SIKKIM,direct
+226,226,Mangan,SIKKIM,direct
+227,227,Namchi,SIKKIM,direct
+228,228,Gyalshing,SIKKIM,direct
+229,229,Changlang,ARUNACHAL PRADESH,direct
+230,230,Dibang Valley,ARUNACHAL PRADESH,direct
+231,231,East Kameng,ARUNACHAL PRADESH,direct
+232,232,East Siang,ARUNACHAL PRADESH,direct
+233,233,Kurung Kumey,ARUNACHAL PRADESH,direct
+234,234,Lohit,ARUNACHAL PRADESH,direct
+235,235,Lower Dibang Valley,ARUNACHAL PRADESH,direct
+236,236,Lower Subansiri,ARUNACHAL PRADESH,direct
+237,237,Papum Pare,ARUNACHAL PRADESH,direct
+238,238,Tawang,ARUNACHAL PRADESH,direct
+239,239,Tirap,ARUNACHAL PRADESH,direct
+240,240,Upper Siang,ARUNACHAL PRADESH,direct
+241,241,Upper Subansiri,ARUNACHAL PRADESH,direct
+242,242,West Kameng,ARUNACHAL PRADESH,direct
+243,243,West Siang,ARUNACHAL PRADESH,direct
+244,244,Dimapur,NAGALAND,direct
+245,245,Kohima,NAGALAND,direct
+246,246,Mokokchung,NAGALAND,direct
+247,247,Mon,NAGALAND,direct
+248,248,Phek,NAGALAND,direct
+249,249,Tuensang,NAGALAND,direct
+250,250,Wokha,NAGALAND,direct
+251,251,Zunheboto,NAGALAND,direct
+252,252,Bishnupur,MANIPUR,direct
+253,253,Chandel,MANIPUR,direct
+254,254,Churachandpur,MANIPUR,direct
+255,255,Imphal East,MANIPUR,direct
+256,256,Imphal West,MANIPUR,direct
+257,257,Senapati,MANIPUR,direct
+258,258,Tamenglong,MANIPUR,direct
+259,259,Thoubal,MANIPUR,direct
+260,260,Ukhrul,MANIPUR,direct
+261,261,Aizawl,MIZORAM,direct
+262,262,Champhai,MIZORAM,direct
+263,263,Kolasib,MIZORAM,direct
+264,264,Lawngtlai,MIZORAM,direct
+265,265,Lunglei,MIZORAM,direct
+266,266,Mamit,MIZORAM,direct
+267,267,Saiha,MIZORAM,direct
+268,268,Serchhip,MIZORAM,direct
+269,269,Dhalai,TRIPURA,direct
+270,270,North Tripura,TRIPURA,direct
+271,271,South Tripura,TRIPURA,direct
+272,272,West Tripura,TRIPURA,direct
+273,273,East Garo Hills,MEGHALAYA,direct
+274,274,East Khasi Hills,MEGHALAYA,direct
+275,275,West Jaintia Hills,MEGHALAYA,direct
+276,276,Ri Bhoi,MEGHALAYA,direct
+277,277,South Garo Hills,MEGHALAYA,direct
+278,278,West Garo Hills,MEGHALAYA,direct
+279,279,West Khasi Hills,MEGHALAYA,direct
+280,280,Barpeta,ASSAM,direct
+281,281,Bongaigaon,ASSAM,direct
+282,282,Cachar,ASSAM,direct
+283,283,Darrang,ASSAM,direct
+284,284,Dhemaji,ASSAM,direct
+285,285,Dhubri,ASSAM,direct
+286,286,Dibrugarh,ASSAM,direct
+287,287,Goalpara,ASSAM,direct
+288,288,Golaghat,ASSAM,direct
+289,289,Hailakandi,ASSAM,direct
+290,290,Jorhat,ASSAM,direct
+291,291,Kamrup,ASSAM,direct
+292,292,Karbi Anglong,ASSAM,direct
+293,293,Karimganj,ASSAM,direct
+294,294,Kokrajhar,ASSAM,direct
+295,295,Lakhimpur,ASSAM,direct
+296,296,Marigaon,ASSAM,direct
+297,297,Nagaon,ASSAM,direct
+298,298,Nalbari,ASSAM,direct
+299,299,Dima Hasao,ASSAM,direct
+300,300,Sivasagar,ASSAM,direct
+301,301,Sonitpur,ASSAM,direct
+302,302,Tinsukia,ASSAM,direct
+303,303,24 Paraganas North,WEST BENGAL,direct
+304,304,24 Paraganas South,WEST BENGAL,direct
+305,305,Bankura,WEST BENGAL,direct
+306,306,Purba Bardhaman,WEST BENGAL,direct
+307,307,Birbhum,WEST BENGAL,direct
+308,308,Coochbehar,WEST BENGAL,direct
+309,309,Darjeeling,WEST BENGAL,direct
+310,310,Dinajpur Dakshin,WEST BENGAL,direct
+311,311,Dinajpur Uttar,WEST BENGAL,direct
+312,312,Hooghly,WEST BENGAL,direct
+313,313,Howrah,WEST BENGAL,direct
+314,314,Jalpaiguri,WEST BENGAL,direct
+315,315,Kolkata,WEST BENGAL,direct
+316,316,Maldah,WEST BENGAL,direct
+317,317,Medinipur East,WEST BENGAL,direct
+318,318,Medinipur West,WEST BENGAL,direct
+319,319,Murshidabad,WEST BENGAL,direct
+320,320,Nadia,WEST BENGAL,direct
+321,321,Purulia,WEST BENGAL,direct
+322,322,Bokaro,JHARKHAND,direct
+323,323,Chatra,JHARKHAND,direct
+324,324,Deoghar,JHARKHAND,direct
+325,325,Dhanbad,JHARKHAND,direct
+326,326,Dumka,JHARKHAND,direct
+327,327,East Singhbum,JHARKHAND,direct
+328,328,Garhwa,JHARKHAND,direct
+329,329,Giridih,JHARKHAND,direct
+330,330,Godda,JHARKHAND,direct
+331,331,Gumla,JHARKHAND,direct
+332,332,Hazaribagh,JHARKHAND,direct
+333,333,Jamtara,JHARKHAND,direct
+334,334,Koderma,JHARKHAND,direct
+335,335,Latehar,JHARKHAND,direct
+336,336,Lohardaga,JHARKHAND,direct
+337,337,Pakur,JHARKHAND,direct
+338,338,Palamu,JHARKHAND,direct
+339,339,Ranchi,JHARKHAND,direct
+340,340,Sahebganj,JHARKHAND,direct
+341,341,Saraikela Kharsawan,JHARKHAND,direct
+342,342,Simdega,JHARKHAND,direct
+343,343,West Singhbhum,JHARKHAND,direct
+344,344,Anugul,ODISHA,direct
+345,345,Balangir,ODISHA,direct
+346,346,Baleshwar,ODISHA,direct
+347,347,Bargarh,ODISHA,direct
+348,348,Bhadrak,ODISHA,direct
+349,349,Boudh,ODISHA,direct
+350,350,Cuttack,ODISHA,direct
+351,351,Deogarh,ODISHA,direct
+352,352,Dhenkanal,ODISHA,direct
+353,353,Gajapati,ODISHA,direct
+354,354,Ganjam,ODISHA,direct
+355,355,Jagatsinghapur,ODISHA,direct
+356,356,Jajapur,ODISHA,direct
+357,357,Jharsuguda,ODISHA,direct
+358,358,Kalahandi,ODISHA,direct
+359,359,Kandhamal,ODISHA,direct
+360,360,Kendrapara,ODISHA,direct
+361,361,Kendujhar,ODISHA,direct
+362,362,Khordha,ODISHA,direct
+363,363,Koraput,ODISHA,direct
+364,364,Malkangiri,ODISHA,direct
+365,365,Mayurbhanj,ODISHA,direct
+366,366,Nabarangpur,ODISHA,direct
+367,367,Nayagarh,ODISHA,direct
+368,368,Nuapada,ODISHA,direct
+369,369,Puri,ODISHA,direct
+370,370,Rayagada,ODISHA,direct
+371,371,Sambalpur,ODISHA,direct
+372,372,Sonepur,ODISHA,direct
+373,373,Sundargarh,ODISHA,direct
+374,374,Bastar,CHHATTISGARH,direct
+375,375,Bilaspur,CHHATTISGARH,direct
+376,376,Dantewada,CHHATTISGARH,direct
+377,377,Dhamtari,CHHATTISGARH,direct
+378,378,Durg,CHHATTISGARH,direct
+379,379,Janjgir-Champa,CHHATTISGARH,direct
+380,380,Jashpur,CHHATTISGARH,direct
+381,381,Kanker,CHHATTISGARH,direct
+382,382,Kabirdham,CHHATTISGARH,direct
+383,383,Korba,CHHATTISGARH,direct
+384,384,Korea,CHHATTISGARH,direct
+385,385,Mahasamund,CHHATTISGARH,direct
+386,386,Raigarh,CHHATTISGARH,direct
+387,387,Raipur,CHHATTISGARH,direct
+388,388,Rajnandgaon,CHHATTISGARH,direct
+389,389,Surguja,CHHATTISGARH,direct
+390,390,Anuppur,MADHYA PRADESH,direct
+391,391,Ashoknagar,MADHYA PRADESH,direct
+392,392,Balaghat,MADHYA PRADESH,direct
+393,393,Barwani,MADHYA PRADESH,direct
+394,394,Betul,MADHYA PRADESH,direct
+395,395,Bhind,MADHYA PRADESH,direct
+396,396,Bhopal,MADHYA PRADESH,direct
+397,397,Burhanpur,MADHYA PRADESH,direct
+398,398,Chhatarpur,MADHYA PRADESH,direct
+399,399,Chhindwara,MADHYA PRADESH,direct
+400,400,Damoh,MADHYA PRADESH,direct
+401,401,Datia,MADHYA PRADESH,direct
+402,402,Dewas,MADHYA PRADESH,direct
+403,403,Dhar,MADHYA PRADESH,direct
+404,404,Dindori,MADHYA PRADESH,direct
+405,405,East Nimar,MADHYA PRADESH,direct
+406,406,Guna,MADHYA PRADESH,direct
+407,407,Gwalior,MADHYA PRADESH,direct
+408,408,Harda,MADHYA PRADESH,direct
+409,409,Narmadapuram,MADHYA PRADESH,direct
+410,410,Indore,MADHYA PRADESH,direct
+411,411,Jabalpur,MADHYA PRADESH,direct
+412,412,Jhabua,MADHYA PRADESH,direct
+413,413,Katni,MADHYA PRADESH,direct
+414,414,Khargone,MADHYA PRADESH,direct
+415,415,Mandla,MADHYA PRADESH,direct
+416,416,Mandsaur,MADHYA PRADESH,direct
+417,417,Morena,MADHYA PRADESH,direct
+418,418,Narsinghpur,MADHYA PRADESH,direct
+419,419,Neemuch,MADHYA PRADESH,direct
+420,420,Panna,MADHYA PRADESH,direct
+421,421,Raisen,MADHYA PRADESH,direct
+422,422,Rajgarh,MADHYA PRADESH,direct
+423,423,Ratlam,MADHYA PRADESH,direct
+424,424,Rewa,MADHYA PRADESH,direct
+425,425,Sagar,MADHYA PRADESH,direct
+426,426,Satna,MADHYA PRADESH,direct
+427,427,Sehore,MADHYA PRADESH,direct
+428,428,Seoni,MADHYA PRADESH,direct
+429,429,Shahdol,MADHYA PRADESH,direct
+430,430,Shajapur,MADHYA PRADESH,direct
+431,431,Sheopur,MADHYA PRADESH,direct
+432,432,Shivpuri,MADHYA PRADESH,direct
+433,433,Sidhi,MADHYA PRADESH,direct
+434,434,Tikamgarh,MADHYA PRADESH,direct
+435,435,Ujjain,MADHYA PRADESH,direct
+436,436,Umaria,MADHYA PRADESH,direct
+437,437,Vidisha,MADHYA PRADESH,direct
+438,438,Ahmadabad,GUJARAT,direct
+439,439,Amreli,GUJARAT,direct
+440,440,Anand,GUJARAT,direct
+441,441,Banas Kantha,GUJARAT,direct
+442,442,Bharuch,GUJARAT,direct
+443,443,Bhavnagar,GUJARAT,direct
+444,444,Dang,GUJARAT,direct
+445,445,Dohad,GUJARAT,direct
+446,446,Gandhinagar,GUJARAT,direct
+447,447,Jamnagar,GUJARAT,direct
+448,448,Junagadh,GUJARAT,direct
+449,449,Kachchh,GUJARAT,direct
+450,450,Kheda,GUJARAT,direct
+451,451,Mahesana,GUJARAT,direct
+452,452,Narmada,GUJARAT,direct
+453,453,Navsari,GUJARAT,direct
+454,454,Panch Mahals,GUJARAT,direct
+455,455,Patan,GUJARAT,direct
+456,456,Porbandar,GUJARAT,direct
+457,457,Rajkot,GUJARAT,direct
+458,458,Sabar Kantha,GUJARAT,direct
+459,459,Surat,GUJARAT,direct
+460,460,Surendranagar,GUJARAT,direct
+461,461,Vadodara,GUJARAT,direct
+462,462,Valsad,GUJARAT,direct
+463,463,Daman,"DADRA,NAGAR HAVELI,DAMAN & DIU",direct
+464,464,Diu,"DADRA,NAGAR HAVELI,DAMAN & DIU",direct
+465,465,Dadra And Nagar Haveli,"DADRA,NAGAR HAVELI,DAMAN & DIU",direct
+466,466,Ahmednagar,MAHARASHTRA,direct
+467,467,Akola,MAHARASHTRA,direct
+468,468,Amravati,MAHARASHTRA,direct
+469,469,Aurangabad,MAHARASHTRA,direct
+470,470,Beed,MAHARASHTRA,direct
+471,471,Bhandara,MAHARASHTRA,direct
+472,472,Buldhana,MAHARASHTRA,direct
+473,473,Chandrapur,MAHARASHTRA,direct
+474,474,Dhule,MAHARASHTRA,direct
+475,475,Gadchiroli,MAHARASHTRA,direct
+476,476,Gondia,MAHARASHTRA,direct
+477,477,Hingoli,MAHARASHTRA,direct
+478,478,Jalgaon,MAHARASHTRA,direct
+479,479,Jalna,MAHARASHTRA,direct
+480,480,Kolhapur,MAHARASHTRA,direct
+481,481,Latur,MAHARASHTRA,direct
+482,482,Mumbai,MAHARASHTRA,direct
+483,483,Mumbai Suburban,MAHARASHTRA,direct
+484,484,Nagpur,MAHARASHTRA,direct
+485,485,Nanded,MAHARASHTRA,direct
+486,486,Nandurbar,MAHARASHTRA,direct
+487,487,Nashik,MAHARASHTRA,direct
+488,488,Osmanabad,MAHARASHTRA,direct
+489,489,Parbhani,MAHARASHTRA,direct
+490,490,Pune,MAHARASHTRA,direct
+491,491,Raigad,MAHARASHTRA,direct
+492,492,Ratnagiri,MAHARASHTRA,direct
+493,493,Sangli,MAHARASHTRA,direct
+494,494,Satara,MAHARASHTRA,direct
+495,495,Sindhudurg,MAHARASHTRA,direct
+496,496,Solapur,MAHARASHTRA,direct
+497,497,Thane,MAHARASHTRA,direct
+498,498,Wardha,MAHARASHTRA,direct
+499,499,Washim,MAHARASHTRA,direct
+500,500,Yavatmal,MAHARASHTRA,direct
+501,501,Adilabad,TELANGANA,direct
+502,502,Anantapur,ANDHRA PRADESH,direct
+503,503,Chittoor,ANDHRA PRADESH,direct
+504,504,Y.S.R.,ANDHRA PRADESH,direct
+505,505,East Godavari,ANDHRA PRADESH,direct
+506,506,Guntur,ANDHRA PRADESH,direct
+507,507,Hyderabad,TELANGANA,direct
+508,508,Karimnagar,TELANGANA,direct
+509,509,Khammam,TELANGANA,direct
+510,510,Krishna,ANDHRA PRADESH,direct
+511,511,Kurnool,ANDHRA PRADESH,direct
+512,512,Mahabubnagar,TELANGANA,direct
+513,513,Medak,TELANGANA,direct
+514,514,Nalgonda,TELANGANA,direct
+515,515,Spsr Nellore,ANDHRA PRADESH,direct
+516,516,Nizamabad,TELANGANA,direct
+517,517,Prakasam,ANDHRA PRADESH,direct
+518,518,Ranga Reddy,TELANGANA,direct
+519,519,Srikakulam,ANDHRA PRADESH,direct
+520,520,Visakhapatanam,ANDHRA PRADESH,direct
+521,521,Vizianagaram,ANDHRA PRADESH,direct
+522,522,Warangal,TELANGANA,direct
+523,523,West Godavari,ANDHRA PRADESH,direct
+524,524,Bagalkote,KARNATAKA,direct
+525,525,Bengaluru Urban,KARNATAKA,direct
+526,526,Bengaluru Rural,KARNATAKA,direct
+527,527,Belagavi,KARNATAKA,direct
+528,528,Ballari,KARNATAKA,direct
+529,529,Bidar,KARNATAKA,direct
+530,530,Vijayapura,KARNATAKA,direct
+531,531,Chamarajanagara,KARNATAKA,direct
+532,532,Chikkamagaluru,KARNATAKA,direct
+533,533,Chitradurga,KARNATAKA,direct
+534,534,Dakshina Kannada,KARNATAKA,direct
+535,535,Davangere,KARNATAKA,direct
+536,536,Dharwad,KARNATAKA,direct
+537,537,Gadag,KARNATAKA,direct
+538,538,Kalaburagi,KARNATAKA,direct
+539,539,Hassan,KARNATAKA,direct
+540,540,Haveri,KARNATAKA,direct
+541,541,Kodagu,KARNATAKA,direct
+542,542,Kolar,KARNATAKA,direct
+543,543,Koppal,KARNATAKA,direct
+544,544,Mandya,KARNATAKA,direct
+545,545,Mysuru,KARNATAKA,direct
+546,546,Raichur,KARNATAKA,direct
+547,547,Shivamogga,KARNATAKA,direct
+548,548,Tumakuru,KARNATAKA,direct
+549,549,Udupi,KARNATAKA,direct
+550,550,Uttara Kannada,KARNATAKA,direct
+551,551,North Goa,GOA,direct
+552,552,South Goa,GOA,direct
+553,553,Lakshadweep District,LAKSHADWEEP,direct
+554,554,Alappuzha,KERALA,direct
+555,555,Ernakulam,KERALA,direct
+556,556,Idukki,KERALA,direct
+557,557,Kannur,KERALA,direct
+558,558,Kasaragod,KERALA,direct
+559,559,Kollam,KERALA,direct
+560,560,Kottayam,KERALA,direct
+561,561,Kozhikode,KERALA,direct
+562,562,Malappuram,KERALA,direct
+563,563,Palakkad,KERALA,direct
+564,564,Pathanamthitta,KERALA,direct
+565,565,Thiruvananthapuram,KERALA,direct
+566,566,Thrissur,KERALA,direct
+567,567,Wayanad,KERALA,direct
+568,568,Chennai,TAMIL NADU,direct
+569,569,Coimbatore,TAMIL NADU,direct
+570,570,Cuddalore,TAMIL NADU,direct
+571,571,Dharmapuri,TAMIL NADU,direct
+572,572,Dindigul,TAMIL NADU,direct
+573,573,Erode,TAMIL NADU,direct
+574,574,Kanchipuram,TAMIL NADU,direct
+575,575,Kanniyakumari,TAMIL NADU,direct
+576,576,Karur,TAMIL NADU,direct
+577,577,Krishnagiri,TAMIL NADU,direct
+578,578,Madurai,TAMIL NADU,direct
+579,579,Nagapattinam,TAMIL NADU,direct
+580,580,Namakkal,TAMIL NADU,direct
+581,581,Perambalur,TAMIL NADU,direct
+582,582,Pudukkottai,TAMIL NADU,direct
+583,583,Ramanathapuram,TAMIL NADU,direct
+584,584,Salem,TAMIL NADU,direct
+585,585,Sivaganga,TAMIL NADU,direct
+586,586,Thanjavur,TAMIL NADU,direct
+587,587,The Nilgiris,TAMIL NADU,direct
+588,588,Theni,TAMIL NADU,direct
+589,589,Thiruvallur,TAMIL NADU,direct
+590,590,Thiruvarur,TAMIL NADU,direct
+591,591,Tiruchirappalli,TAMIL NADU,direct
+592,592,Tirunelveli,TAMIL NADU,direct
+593,593,Tiruvannamalai,TAMIL NADU,direct
+594,594,Tuticorin,TAMIL NADU,direct
+595,595,Vellore,TAMIL NADU,direct
+596,596,Villupuram,TAMIL NADU,direct
+597,597,Virudhunagar,TAMIL NADU,direct
+598,598,Karaikal,PUDUCHERRY,direct
+599,600,Mahe,PUDUCHERRY,fold_to_parent
+600,600,Pondicherry,PUDUCHERRY,direct
+601,600,Yanam,PUDUCHERRY,fold_to_parent
+602,602,South Andamans,ANDAMAN & NICOBAR,direct
+603,603,Nicobars,ANDAMAN & NICOBAR,direct
+604,604,Nuh,HARYANA,direct
+605,605,Barnala,PUNJAB,direct
+606,606,Khunti,JHARKHAND,direct
+607,607,Ramgarh,JHARKHAND,direct
+608,608,S.A.S Nagar,PUNJAB,direct
+609,609,Tarn Taran,PUNJAB,direct
+610,610,Ariyalur,TAMIL NADU,direct
+611,611,Arwal,BIHAR,direct
+612,612,Chirang,ASSAM,direct
+613,613,Peren,NAGALAND,direct
+614,614,Kiphire,NAGALAND,direct
+615,615,Longleng,NAGALAND,direct
+616,616,Baksa,ASSAM,direct
+617,617,Udalguri,ASSAM,direct
+618,618,Kamrup Metro,ASSAM,direct
+619,619,Palwal,HARYANA,direct
+620,620,Kishtwar,JAMMU & KASHMIR,direct
+621,621,Ramban,JAMMU & KASHMIR,direct
+622,622,Kulgam,JAMMU & KASHMIR,direct
+623,623,Bandipora,JAMMU & KASHMIR,direct
+624,624,Samba,JAMMU & KASHMIR,direct
+625,625,Shopian,JAMMU & KASHMIR,direct
+626,626,Ganderbal,JAMMU & KASHMIR,direct
+627,627,Reasi,JAMMU & KASHMIR,direct
+628,628,Anjaw,ARUNACHAL PRADESH,direct
+629,629,Pratapgarh,RAJASTHAN,direct
+630,630,Chikkaballapura,KARNATAKA,direct
+631,631,Ramanagara,KARNATAKA,direct
+632,632,North And Middle Andaman,ANDAMAN & NICOBAR,direct
+633,633,Kasganj,UTTAR PRADESH,direct
+634,634,Tiruppur,TAMIL NADU,direct
+635,635,Yadgir,KARNATAKA,direct
+636,636,Bijapur,CHHATTISGARH,direct
+637,637,Narayanpur,CHHATTISGARH,direct
+638,638,Singrauli,MADHYA PRADESH,direct
+639,639,Alirajpur,MADHYA PRADESH,direct
+640,640,Amethi,UTTAR PRADESH,direct
+641,641,Tapi,GUJARAT,direct
+642,642,Sukma,CHHATTISGARH,direct
+643,643,Kondagaon,CHHATTISGARH,direct
+644,644,Baloda Bazar,CHHATTISGARH,direct
+645,645,Gariyaband,CHHATTISGARH,direct
+646,646,Balod,CHHATTISGARH,direct
+647,647,Mungeli,CHHATTISGARH,direct
+648,648,Surajpur,CHHATTISGARH,direct
+649,649,Balrampur,CHHATTISGARH,direct
+650,650,Bemetara,CHHATTISGARH,direct
+651,651,Fazilka,PUNJAB,direct
+652,652,Khowai,TRIPURA,direct
+653,653,Sepahijala,TRIPURA,direct
+654,654,Gomati,TRIPURA,direct
+655,655,Unakoti,TRIPURA,direct
+656,656,North Garo Hills,MEGHALAYA,direct
+657,657,East Jaintia Hills,MEGHALAYA,direct
+658,658,South West Khasi Hills,MEGHALAYA,direct
+659,659,Sambhal,UTTAR PRADESH,direct
+660,660,Shamli,UTTAR PRADESH,direct
+661,661,Hapur,UTTAR PRADESH,direct
+662,662,Pathankot,PUNJAB,direct
+663,663,South West Garo Hills,MEGHALAYA,direct
+664,664,Alipurduar,WEST BENGAL,direct
+665,665,Palghar,MAHARASHTRA,direct
+666,666,Longding,ARUNACHAL PRADESH,direct
+667,667,Agar Malwa,MADHYA PRADESH,direct
+668,668,Chhotaudepur,GUJARAT,direct
+669,669,Mahisagar,GUJARAT,direct
+670,670,South East,DELHI,direct
+671,,Shahdara,DELHI,excluded_shahdara
+672,672,Arvalli,GUJARAT,direct
+673,673,Morbi,GUJARAT,direct
+674,674,Devbhumi Dwarka,GUJARAT,direct
+675,675,Gir Somnath,GUJARAT,direct
+676,676,Botad,GUJARAT,direct
+677,677,Kra Daadi,ARUNACHAL PRADESH,direct
+678,678,Namsai,ARUNACHAL PRADESH,direct
+679,679,Siang,ARUNACHAL PRADESH,direct
+680,680,Nirmal,TELANGANA,direct
+681,681,Jagitial,TELANGANA,direct
+682,682,Peddapalli,TELANGANA,direct
+683,683,Rajanna Sircilla,TELANGANA,direct
+684,684,Mancherial,TELANGANA,direct
+685,685,Kamareddy,TELANGANA,direct
+686,686,Hanumakonda,TELANGANA,direct
+687,687,Jayashankar Bhupalapally,TELANGANA,direct
+688,688,Mahabubabad,TELANGANA,direct
+689,689,Jangoan,TELANGANA,direct
+690,690,Bhadradri Kothagudem,TELANGANA,direct
+691,691,Sangareddy,TELANGANA,direct
+692,692,Siddipet,TELANGANA,direct
+693,693,Wanaparthy,TELANGANA,direct
+694,694,Nagarkurnool,TELANGANA,direct
+695,695,Jogulamba Gadwal,TELANGANA,direct
+696,696,Suryapet,TELANGANA,direct
+697,697,Yadadri Bhuvanagiri,TELANGANA,direct
+698,698,Vikarabad,TELANGANA,direct
+699,699,Kumuram Bheem Asifabad,TELANGANA,direct
+700,700,Medchal Malkajgiri,TELANGANA,direct
+701,701,Charki Dadri,HARYANA,direct
+702,702,Kalimpong,WEST BENGAL,direct
+703,703,Jhargram,WEST BENGAL,direct
+704,704,Paschim Bardhaman,WEST BENGAL,direct
+705,705,Biswanath,ASSAM,direct
+706,706,Majuli,ASSAM,direct
+707,707,South Salmara Mancachar,ASSAM,direct
+708,708,Charaideo,ASSAM,direct
+709,709,Hojai,ASSAM,direct
+710,710,West Karbi Anglong,ASSAM,direct
+711,711,Kakching,MANIPUR,direct
+712,712,Kangpokpi,MANIPUR,direct
+713,713,Jiribam,MANIPUR,direct
+714,714,Noney,MANIPUR,direct
+715,715,Pherzawl,MANIPUR,direct
+716,716,Tengnoupal,MANIPUR,direct
+717,717,Kamjong,MANIPUR,direct
+718,718,Kamle,ARUNACHAL PRADESH,direct
+719,719,Lower Siang,ARUNACHAL PRADESH,direct
+720,720,Mulugu,TELANGANA,direct
+721,721,Narayanpet,TELANGANA,direct
+722,722,Niwari,MADHYA PRADESH,direct
+723,723,Pakke Kessang,ARUNACHAL PRADESH,direct
+724,724,Leparada,ARUNACHAL PRADESH,direct
+725,725,Shi Yomi,ARUNACHAL PRADESH,direct
+726,726,Hnahthial,MIZORAM,direct
+727,727,Saitual,MIZORAM,direct
+728,728,Khawzawl,MIZORAM,direct
+729,729,Kallakurichi,TAMIL NADU,direct
+730,730,Chengalpattu,TAMIL NADU,direct
+731,731,Ranipet,TAMIL NADU,direct
+732,732,Tirupathur,TAMIL NADU,direct
+733,733,Tenkasi,TAMIL NADU,direct
+734,734,Gaurella Pendra Marwahi,CHHATTISGARH,direct
+735,735,Mayiladuthurai,TAMIL NADU,direct
+736,736,Noklak,NAGALAND,direct
+737,737,Malerkotla,PUNJAB,direct
+738,738,Vijayanagar,KARNATAKA,direct
+739,739,Bajali,ASSAM,direct
+740,740,Eastern West Khasi Hills,MEGHALAYA,direct
+741,741,Pakyong,SIKKIM,direct
+742,742,Soreng,SIKKIM,direct
+743,743,Parvathipuram Manyam,ANDHRA PRADESH,direct
+744,744,Anakapalli,ANDHRA PRADESH,direct
+745,745,Alluri Sitharama Raju,ANDHRA PRADESH,direct
+746,746,Kakinada,ANDHRA PRADESH,direct
+747,747,Konaseema,ANDHRA PRADESH,direct
+748,748,Eluru,ANDHRA PRADESH,direct
+749,749,Ntr,ANDHRA PRADESH,direct
+750,750,Bapatla,ANDHRA PRADESH,direct
+751,751,Palnadu,ANDHRA PRADESH,direct
+752,752,Tirupati,ANDHRA PRADESH,direct
+753,753,Annamayya,ANDHRA PRADESH,direct
+754,754,Sri Sathya Sai,ANDHRA PRADESH,direct
+755,755,Nandyal,ANDHRA PRADESH,direct
+756,756,Tamulpur,ASSAM,direct
+757,757,Tseminyu,NAGALAND,direct
+758,758,Chumoukedima,NAGALAND,direct
+759,759,Khairgarh Chhuikhadan Gandai,CHHATTISGARH,direct
+760,760,Manendragarh Chirimiri Bharatpur,CHHATTISGARH,direct
+761,761,Mohla Manpur Ambagarh Chouki,CHHATTISGARH,direct
+762,762,Sakti,CHHATTISGARH,direct
+763,763,Sarangarh Bilaigarh,CHHATTISGARH,direct
+764,764,Niuland,NAGALAND,direct
+765,765,Shamator,NAGALAND,direct
+766,766,Itanagar capital complex,ARUNACHAL PRADESH,direct
+767,767,Deeg,RAJASTHAN,direct
+768,768,Didwana Kuchaman,RAJASTHAN,direct
+769,102,Dudu,RAJASTHAN,fold_to_parent
+770,770,Khairthal-Tijara,RAJASTHAN,direct
+771,113,Gangapurcity,RAJASTHAN,fold_to_parent
+772,772,Phalodi,RAJASTHAN,direct
+773,114,Neem Ka Thana,RAJASTHAN,fold_to_parent
+774,774,Beawar,RAJASTHAN,direct
+775,775,Balotra,RAJASTHAN,direct
+776,100,Anoopgarh,RAJASTHAN,fold_to_parent
+777,777,Salumbar,RAJASTHAN,direct
+778,107,Jodhpur Gramin,RAJASTHAN,fold_to_parent
+779,104,Sanchor,RAJASTHAN,fold_to_parent
+780,92,Shahpura,RAJASTHAN,fold_to_parent
+781,86,Kekri,RAJASTHAN,fold_to_parent
+782,782,Kotputli-Behror,RAJASTHAN,direct
+783,102,Jaipur Gramin,RAJASTHAN,fold_to_parent
+,790,,,no_boundary
+,791,,,no_boundary
+,787,,,no_boundary
+,786,,,no_boundary
+,796,,,no_boundary
+,795,,,no_boundary
+,794,,,no_boundary
+,793,,,no_boundary
+,789,,,no_boundary
+,792,,,no_boundary
+,798,,,no_boundary
+,801,,,no_boundary
+,799,,,no_boundary
+,802,,,no_boundary
+,797,,,no_boundary
+,800,,,no_boundary
+,784,,,no_boundary
+,785,,,no_boundary
+,788,,,no_boundary

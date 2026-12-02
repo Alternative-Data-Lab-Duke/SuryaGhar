@@ -1,0 +1,4 @@
+dist_lgd,district_name_boundary_file,district_area_km2,building_count,building_footprint_area_km2,buildings_per_km2,mean_building_area_m2,confidence_threshold
+438,Ahmadabad,7259.998145,1102752,141.798423,151.894254,128.585959,0.75
+446,Gandhinagar,2107.748334,408761,45.464031,193.932546,111.223995,0.75
+484,Nagpur,9924.373215,1000746,101.629847,100.837199,101.554088,0.75

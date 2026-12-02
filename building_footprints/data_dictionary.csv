@@ -1,0 +1,34 @@
+field,unit,definition
+dist_lgd,LGD code,Join key. The current-LGD files use the project's 790-code snapshot. The raw-boundary file uses the 783 positive codes in the Bharatmaps boundary archive.
+district_name_boundary_file,text,District name supplied by the boundary archive.
+state_name_boundary_file,text,State or union territory name supplied by the boundary archive.
+team_boundary_status,text,Boundary status from the team's pinned table. Values are exact or approximate or no data. This describes district geometry alignment.
+source_boundary_codes,pipe-separated LGD codes,All source polygons contributing to the current district. Blank when a boundary is unavailable.
+district_area_km2,km²,Full district polygon area calculated with a WGS84 authalic sphere. Folded districts use the geographic union of the contributing polygons.
+building_count,buildings,Number of Google Open Buildings V3 detections with a centroid assigned to the district and a score at or above the cutoff. Blank for no_boundary or no_source_records.
+building_footprint_area_km2,km²,Sum of source polygon footprint areas for the detections counted. Blank when building_count is blank.
+buildings_per_km2,buildings/km²,Building count divided by full district polygon area. Rows with catalog gaps can understate density.
+mean_building_area_m2,m²,Sum of detected footprint areas in square meters divided by detection count. Blank for missing values and zero detections.
+confidence_threshold,Google detection score,Inclusive minimum score. Values are 0.65 or 0.70 or 0.75 or 0.85. The threshold has no fixed precision interpretation across districts.
+footprint_coverage_status,text,"published_tiles_scanned means the tile scan found detections and the geometry audit identified no candidate catalog gap. catalog_gap means some district geometry may intersect an unlisted tile and recorded totals are observed detections only. no_detections_at_065 means the scan assigned zero detections at the lowest cutoff. no_source_records means source coverage could not support a numeric estimate. no_boundary means the current LGD district has no boundary in the archive."
+published_tiles_processed,tiles,Number of published S2 tiles processed among the district's conservative bounding-box candidates. A tile can contribute zero points to a district.
+possibly_intersecting_unlisted_tiles,pipe-separated S2 tokens,Unlisted S2 tiles that were not ruled out by the conservative edge and containment geometry test.
+source_boundary_lgd,LGD code,Source boundary code used in the crosswalk. Blank for current districts with no boundary.
+current_dist_lgd,LGD code,Destination LGD code used in the crosswalk. Blank for Shahdara.
+source_boundary_name,text,Original district name from the boundary archive.
+source_state_name,text,Original state or union territory name from the boundary archive.
+mapping,text,Crosswalk relationship. Values are direct or fold_to_parent or excluded_shahdara or no_boundary.
+s2_level6_tile,S2 token,Spatial tile identifier in the Google Open Buildings V3 point data bucket.
+catalog_status,text,scanned if the Google object was listed and read in full. unlisted if the candidate object was absent from the queried catalog.
+compressed_bytes,bytes,Object size in the Google source catalog. Zero for unlisted candidates.
+object_generation,text,Google Cloud Storage object generation pinned when the tile was read.
+google_md5_base64,text,Source-reported object checksum recorded for provenance. Browser decoding also checked the gzip data stream.
+source_rows_scanned,rows,All point records read from the tile. Includes records outside the selected district polygons.
+rows_assigned,rows,Point records with score at least 0.65 assigned to one selected boundary before the team's LGD folds or exclusion.
+ambiguous_centroids,rows,Assigned source rows covered by multiple raw boundary polygons. Assigned once to the lowest LGD code.
+rows_below_065,rows,Source records whose confidence score falls below 0.65.
+current_districts_with_observed_metrics,districts,Current LGD rows with numeric metrics. Includes rows flagged catalog_gap when observations are available.
+detected_buildings,buildings,Sum of counts in the 790-code product for the specified cutoff.
+footprint_km2,km²,Sum of detected footprint area in the 790-code product for the specified cutoff.
+weighted_mean_building_area_m2,m²,National sum of observed footprint areas in square meters divided by the national total detection count.
+districts_with_positive_detections,districts,Number of current LGD rows with a building count above zero at the specified cutoff.

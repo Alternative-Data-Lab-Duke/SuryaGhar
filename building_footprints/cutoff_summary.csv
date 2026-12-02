@@ -1,0 +1,5 @@
+confidence_threshold,current_districts_with_observed_metrics,detected_buildings,footprint_km2,weighted_mean_building_area_m2,districts_with_positive_detections
+0.65,771,515085311,33359.889524,64.765756,771
+0.70,771,410594649,30043.962522,73.171832,771
+0.75,771,292230417,24931.726152,85.315302,771
+0.85,771,65418353,9452.490006,144.492938,771
