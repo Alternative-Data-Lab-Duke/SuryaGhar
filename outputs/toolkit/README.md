@@ -8,6 +8,7 @@ Toolkit version tested: github.com/Project-Dhara/Dhara, commit 8973781 (4 Dec 20
 
 | File | What it is |
 |---|---|
+| `SUMMARY_FOR_EKSTEP.md` | One-page summary for EkStep: what worked, what broke and suggested fixes. |
 | `toolkit_test_log.csv` | One row per finding: date, Toolkit step, DHARA stage, issue, evidence, workaround, severity. |
 | `lgd_match_scored.csv` | Each district name, the LGD code the Toolkit suggested, our correct code, and whether the suggestion was right, wrong or not found. |
 | `nmds_concept_metadata.csv` | Our answers to the 36 NMDS 2.0 metadata fields, in the format the Toolkit's "Auto-fill from file" accepts. |
