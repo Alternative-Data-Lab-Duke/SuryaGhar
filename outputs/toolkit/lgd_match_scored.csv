@@ -1,0 +1,860 @@
+value,result,type,code,name,is_current_name,correct
+Nicobars,single,State,35,Andaman And Nicobar Islands,True,False
+North And Middle Andaman,not_found,,,,True,False
+South Andamans,not_found,,,,True,False
+Alluri Sitharama Raju,not_found,,,,True,False
+Anakapalli,not_found,,,,True,False
+Ananthapuramu,not_found,,,,True,False
+Annamayya,not_found,,,,True,False
+Bapatla,not_found,,,,True,False
+Chittoor,not_found,,,,True,False
+Dr. B.R. Ambedkar Konaseema,not_found,,,,True,False
+East Godavari,not_found,,,,True,False
+Eluru,not_found,,,,True,False
+Guntur,not_found,,,,True,False
+Kakinada,not_found,,,,True,False
+Krishna,single,Ward,1289806,Krishna Nagar,True,False
+Kurnool,not_found,,,,True,False
+Markapuram,not_found,,,,True,False
+Nandyal,not_found,,,,True,False
+Ntr,not_found,,,,True,False
+Palnadu,not_found,,,,True,False
+Parvathipuram Manyam,not_found,,,,True,False
+Polavaram,not_found,,,,True,False
+Prakasam,not_found,,,,True,False
+Sri Potti Sriramulu Nellore,not_found,,,,True,False
+Sri Sathya Sai,not_found,,,,True,False
+Srikakulam,not_found,,,,True,False
+Tirupati,not_found,,,,True,False
+Visakhapatnam,not_found,,,,True,False
+Vizianagaram,not_found,,,,True,False
+West Godavari,not_found,,,,True,False
+Y.S.R. Kadapa,not_found,,,,True,False
+Anjaw,not_found,,,,True,False
+Bichom,not_found,,,,True,False
+Changlang,not_found,,,,True,False
+Dibang Valley,not_found,,,,True,False
+East Kameng,not_found,,,,True,False
+East Siang,not_found,,,,True,False
+Kamle,multiple,Ward,1289927,Kamla Nagar,True,False
+Keyi Panyor,not_found,,,,True,False
+Kra Daadi,not_found,,,,True,False
+Kurung Kumey,not_found,,,,True,False
+Leparada,not_found,,,,True,False
+Lohit,not_found,,,,True,False
+Longding,not_found,,,,True,False
+Lower Dibang Valley,not_found,,,,True,False
+Lower Siang,not_found,,,,True,False
+Lower Subansiri,not_found,,,,True,False
+Namsai,not_found,,,,True,False
+Pakke Kessang,not_found,,,,True,False
+Papum Pare,not_found,,,,True,False
+Shi Yomi,not_found,,,,True,False
+Siang,not_found,,,,True,False
+Tawang,not_found,,,,True,False
+Tirap,not_found,,,,True,False
+Upper Siang,not_found,,,,True,False
+Upper Subansiri,not_found,,,,True,False
+West Kameng,not_found,,,,True,False
+West Siang,not_found,,,,True,False
+Bajali,not_found,,,,True,False
+Baksa,not_found,,,,True,False
+Barpeta,not_found,,,,True,False
+Biswanath,not_found,,,,True,False
+Bongaigaon,not_found,,,,True,False
+Cachar,not_found,,,,True,False
+Charaideo,not_found,,,,True,False
+Chirang,multiple,Ward,1290041,Chirag Delhi,True,False
+Darrang,not_found,,,,True,False
+Dhemaji,not_found,,,,True,False
+Dhubri,not_found,,,,True,False
+Dibrugarh,not_found,,,,True,False
+Dima Hasao,not_found,,,,True,False
+Goalpara,not_found,,,,True,False
+Golaghat,not_found,,,,True,False
+Hailakandi,not_found,,,,True,False
+Hojai,not_found,,,,True,False
+Jorhat,not_found,,,,True,False
+Kamrup,not_found,,,,True,False
+Kamrup Metro,not_found,,,,True,False
+Karbi Anglong,not_found,,,,True,False
+Kokrajhar,not_found,,,,True,False
+Lakhimpur,not_found,,,,True,False
+Majuli,not_found,,,,True,False
+Marigaon,not_found,,,,True,False
+Nagaon,not_found,,,,True,False
+Nalbari,not_found,,,,True,False
+Sivasagar,not_found,,,,True,False
+Sonitpur,not_found,,,,True,False
+South Salmara Mancachar,not_found,,,,True,False
+Sribhumi,not_found,,,,True,False
+Tamulpur,multiple,Ward,1289858,Kamalpur,True,False
+Tinsukia,not_found,,,,True,False
+Udalguri,not_found,,,,True,False
+West Karbi Anglong,not_found,,,,True,False
+Araria,not_found,,,,True,False
+Arwal,not_found,,,,True,False
+Aurangabad,not_found,,,,True,False
+Banka,single,Village,63909,Bankauli (Ct),True,False
+Begusarai,not_found,,,,True,False
+Bhagalpur,not_found,,,,True,False
+Bhojpur,not_found,,,,True,False
+Buxar,not_found,,,,True,False
+Darbhanga,not_found,,,,True,False
+Gaya,multiple,Ward,1290026,Aya Nagar,True,False
+Gopalganj,not_found,,,,True,False
+Jamui,not_found,,,,True,False
+Jehanabad,not_found,,,,True,False
+Kaimur (Bhabua),not_found,,,,True,False
+Katihar,not_found,,,,True,False
+Khagaria,not_found,,,,True,False
+Kishanganj,single,Ward,1289930,Kishan Ganj,True,False
+Lakhisarai,not_found,,,,True,False
+Madhepura,not_found,,,,True,False
+Madhubani,not_found,,,,True,False
+Munger,multiple,Village,63877,Sunger Pur Delhi,True,False
+Muzaffarpur,not_found,,,,True,False
+Nalanda,not_found,,,,True,False
+Nawada,single,Ward,1289980,Nawada,True,False
+Pashchim Champaran,not_found,,,,True,False
+Patna,not_found,,,,True,False
+Purbi Champaran,not_found,,,,True,False
+Purnia,not_found,,,,True,False
+Rohtas,single,Ward,1289823,Rohtash Nagar,True,False
+Saharsa,not_found,,,,True,False
+Samastipur,single,Village,64018,Samas Pur Khalsa,True,False
+Saran,single,Village,64040,Sarang Pur,True,False
+Sheikhpura,not_found,,,,True,False
+Sheohar,not_found,,,,True,False
+Sitamarhi,not_found,,,,True,False
+Siwan,multiple,Ward,1289922,Sawan Park,True,False
+Supaul,not_found,,,,True,False
+Vaishali,not_found,,,,True,False
+Chandigarh,single,State,4,Chandigarh,True,False
+Balod,not_found,,,,True,False
+Balodabazar-Bhatapara,not_found,,,,True,False
+Balrampur-Ramanujganj,not_found,,,,True,False
+Bastar,not_found,,,,True,False
+Bemetara,not_found,,,,True,False
+Bijapur,single,Village,63902,Bodh Pur Bija Pur,True,False
+Bilaspur,multiple,Village,63914,Libas Pur (Ct),True,False
+Dakshin Bastar Dantewada,not_found,,,,True,False
+Dhamtari,not_found,,,,True,False
+Durg,not_found,,,,True,False
+Gariyaband,not_found,,,,True,False
+Gaurela-Pendra-Marwahi,not_found,,,,True,False
+Janjgir-Champa,not_found,,,,True,False
+Jashpur,not_found,,,,True,False
+Kabeerdham,not_found,,,,True,False
+Khairagarh-Chhuikhadan-Gandai,not_found,,,,True,False
+Kondagaon,not_found,,,,True,False
+Korba,not_found,,,,True,False
+Korea,not_found,,,,True,False
+Mahasamund,not_found,,,,True,False
+Manendragarh-Chirmiri-Bharatpur(M C B),not_found,,,,True,False
+Mohla-Manpur-Ambagarh Chouki,not_found,,,,True,False
+Mungeli,not_found,,,,True,False
+Narayanpur,not_found,,,,True,False
+Raigarh,not_found,,,,True,False
+Raipur,single,Village,961269,Raipur Khurd,True,False
+Rajnandgaon,not_found,,,,True,False
+Sakti,not_found,,,,True,False
+Sarangarh-Bilaigarh,not_found,,,,True,False
+Sukma,not_found,,,,True,False
+Surajpur,multiple,Village,961357,Rajpur Chhawni,True,False
+Surguja,not_found,,,,True,False
+Uttar Bastar Kanker,not_found,,,,True,False
+Central,single,District,77,Central,True,True
+Central North,single,District,796,Central North,True,True
+East,single,District,78,East,True,True
+New Delhi,single,District,79,New Delhi,True,True
+North,single,District,80,North,True,True
+North East,single,District,81,North East,True,True
+North West,single,District,82,North West,True,True
+Old Delhi,single,District,795,Old Delhi,True,True
+Outer North,single,District,794,Outer North,True,True
+South,single,District,83,South,True,True
+South East,single,District,670,South East,True,True
+South West,single,District,84,South West,True,True
+West,single,District,85,West,True,True
+Kushavati,not_found,,,,True,False
+North Goa,not_found,,,,True,False
+South Goa,not_found,,,,True,False
+Ahmedabad,not_found,,,,True,False
+Amreli,not_found,,,,True,False
+Anand,multiple,Ward,1289931,Anand Parbat,True,False
+Arvalli,not_found,,,,True,False
+Banas Kantha,not_found,,,,True,False
+Bharuch,not_found,,,,True,False
+Bhavnagar,not_found,,,,True,False
+Botad,not_found,,,,True,False
+Chhotaudepur,not_found,,,,True,False
+Dahod,not_found,,,,True,False
+Dangs,not_found,,,,True,False
+Devbhumi Dwarka,not_found,,,,True,False
+Gandhinagar,single,Sub District,439,Gandhi Nagar,True,False
+Gir Somnath,not_found,,,,True,False
+Jamnagar,multiple,Ward,1289822,Ram Nagar,True,False
+Junagadh,not_found,,,,True,False
+Kachchh,not_found,,,,True,False
+Kheda,multiple,Village,64050,Khera (Ct),True,False
+Mahesana,not_found,,,,True,False
+Mahisagar,not_found,,,,True,False
+Morbi,not_found,,,,True,False
+Narmada,not_found,,,,True,False
+Navsari,not_found,,,,True,False
+Panch Mahals,not_found,,,,True,False
+Patan,not_found,,,,True,False
+Porbandar,single,Village,63918,Pehlad Pur Bangar (Ct),True,False
+Rajkot,not_found,,,,True,False
+Sabar Kantha,not_found,,,,True,False
+Surat,not_found,,,,True,False
+Surendranagar,not_found,,,,True,False
+Tapi,not_found,,,,True,False
+Vadodara,not_found,,,,True,False
+Valsad,not_found,,,,True,False
+Vav-Tharad,not_found,,,,True,False
+Ambala,not_found,,,,True,False
+Bhiwani,not_found,,,,True,False
+Charkhi Dadri,not_found,,,,True,False
+Faridabad,single,Village,64080,Saidabad (Ct),True,False
+Fatehabad,not_found,,,,True,False
+Gurugram,not_found,,,,True,False
+Hansi,not_found,,,,True,False
+Hisar,not_found,,,,True,False
+Jhajjar,not_found,,,,True,False
+Jind,single,Village,63896,Zind Pur,True,False
+Kaithal,not_found,,,,True,False
+Karnal,not_found,,,,True,False
+Kurukshetra,not_found,,,,True,False
+Mahendragarh,not_found,,,,True,False
+Nuh,not_found,,,,True,False
+Palwal,not_found,,,,True,False
+Panchkula,not_found,,,,True,False
+Panipat,not_found,,,,True,False
+Rewari,not_found,,,,True,False
+Rohtak,not_found,,,,True,False
+Sirsa,not_found,,,,True,False
+Sonipat,not_found,,,,True,False
+Yamunanagar,not_found,,,,True,False
+Chamba,not_found,,,,True,False
+Hamirpur,multiple,Village,63870,Hamid Pur,True,False
+Kangra,not_found,,,,True,False
+Kinnaur,not_found,,,,True,False
+Kullu,not_found,,,,True,False
+Lahaul And Spiti,not_found,,,,True,False
+Mandi,single,Village,64068,Dera Mandi (Ct),True,False
+Shimla,not_found,,,,True,False
+Sirmaur,not_found,,,,True,False
+Solan,not_found,,,,True,False
+Una,not_found,,,,True,False
+Anantnag,not_found,,,,True,False
+Bandipora,not_found,,,,True,False
+Baramulla,not_found,,,,True,False
+Budgam,not_found,,,,True,False
+Doda,not_found,,,,True,False
+Ganderbal,not_found,,,,True,False
+Jammu,single,State,1,Jammu And Kashmir,True,False
+Kathua,not_found,,,,True,False
+Kishtwar,not_found,,,,True,False
+Kulgam,not_found,,,,True,False
+Kupwara,not_found,,,,True,False
+Poonch,not_found,,,,True,False
+Pulwama,not_found,,,,True,False
+Rajouri,multiple,Ward,1289958,Rajouri Garden,True,False
+Ramban,single,Village,63898,Mohd. Pur Ramzan Pur,True,False
+Reasi,not_found,,,,True,False
+Samba,multiple,Village,63962,Saba Pur Delhi,True,False
+Shopian,not_found,,,,True,False
+Srinagar,multiple,Ward,1289920,Tri Nagar,True,False
+Udhampur,multiple,Village,961311,Budhanpur,True,False
+Bokaro,not_found,,,,True,False
+Chatra,not_found,,,,True,False
+Deoghar,not_found,,,,True,False
+Dhanbad,not_found,,,,True,False
+Dumka,not_found,,,,True,False
+East Singhbum,not_found,,,,True,False
+Garhwa,not_found,,,,True,False
+Giridih,not_found,,,,True,False
+Godda,not_found,,,,True,False
+Gumla,not_found,,,,True,False
+Hazaribagh,not_found,,,,True,False
+Jamtara,not_found,,,,True,False
+Khunti,not_found,,,,True,False
+Koderma,not_found,,,,True,False
+Latehar,not_found,,,,True,False
+Lohardaga,not_found,,,,True,False
+Pakur,not_found,,,,True,False
+Palamu,multiple,Ward,1290007,Palam,True,False
+Ramgarh,not_found,,,,True,False
+Ranchi,not_found,,,,True,False
+Sahebganj,not_found,,,,True,False
+Saraikela Kharsawan,not_found,,,,True,False
+Simdega,not_found,,,,True,False
+West Singhbhum,not_found,,,,True,False
+Bagalkote,not_found,,,,True,False
+Ballari,not_found,,,,True,False
+Belagavi,not_found,,,,True,False
+Bengaluru Rural,not_found,,,,True,False
+Bengaluru South,not_found,,,,True,False
+Bengaluru Urban,not_found,,,,True,False
+Bidar,multiple,State,10,Bihar,True,False
+Chamarajanagar,not_found,,,,True,False
+Chikkaballapura,not_found,,,,True,False
+Chikkamagaluru,not_found,,,,True,False
+Chitradurga,not_found,,,,True,False
+Dakshina Kannada,not_found,,,,True,False
+Davanagere,not_found,,,,True,False
+Dharwad,not_found,,,,True,False
+Gadag,single,Village,64062,Gadai Pur,True,False
+Hassan,single,Village,64026,Hasan Pur,True,False
+Haveri,single,State,38,The Dadra And Nagar Haveli And Daman And Diu,True,False
+Kalaburagi,not_found,,,,True,False
+Kodagu,not_found,,,,True,False
+Kolar,single,Village,64085,Molar Band (Ct),True,False
+Koppal,not_found,,,,True,False
+Mandya,not_found,,,,True,False
+Mysuru,not_found,,,,True,False
+Raichur,not_found,,,,True,False
+Shivamogga,not_found,,,,True,False
+Tumakuru,not_found,,,,True,False
+Udupi,not_found,,,,True,False
+Uttara Kannada,not_found,,,,True,False
+Vijayanagara,not_found,,,,True,False
+Vijayapura,not_found,,,,True,False
+Yadgir,not_found,,,,True,False
+Alappuzha,not_found,,,,True,False
+Ernakulam,not_found,,,,True,False
+Idukki,not_found,,,,True,False
+Kannur,not_found,,,,True,False
+Kasaragod,not_found,,,,True,False
+Kollam,not_found,,,,True,False
+Kottayam,not_found,,,,True,False
+Kozhikode,not_found,,,,True,False
+Malappuram,not_found,,,,True,False
+Palakkad,not_found,,,,True,False
+Pathanamthitta,not_found,,,,True,False
+Thiruvananthapuram,not_found,,,,True,False
+Thrissur,not_found,,,,True,False
+Wayanad,not_found,,,,True,False
+Changthang,not_found,,,,True,False
+Drass,not_found,,,,True,False
+Kargil,not_found,,,,True,False
+Leh Ladakh,not_found,,,,True,False
+Nubra,not_found,,,,True,False
+Sankoo,not_found,,,,True,False
+Sham,single,Village,63984,Shamas Pur,True,False
+Zanskar,not_found,,,,True,False
+Lakshadweep District,not_found,,,,True,False
+Agar-Malwa,not_found,,,,True,False
+Alirajpur,not_found,,,,True,False
+Anuppur,not_found,,,,True,False
+Ashoknagar,multiple,Ward,1289789,New Ashok Nagar,True,False
+Balaghat,not_found,,,,True,False
+Barwani,not_found,,,,True,False
+Betul,not_found,,,,True,False
+Bhind,not_found,,,,True,False
+Bhopal,not_found,,,,True,False
+Burhanpur,single,Village,961311,Budhanpur,True,False
+Chhatarpur,multiple,Sub District,7587,Chhatarpur,True,False
+Chhindwara,not_found,,,,True,False
+Damoh,not_found,,,,True,False
+Datia,not_found,,,,True,False
+Dewas,not_found,,,,True,False
+Dhar,single,Ward,1289876,Budh Vhar,True,False
+Dindori,not_found,,,,True,False
+Guna,not_found,,,,True,False
+Gwalior,not_found,,,,True,False
+Harda,single,Ward,1289869,Swami Sharda Nand Colony,True,False
+Indore,not_found,,,,True,False
+Jabalpur,multiple,Ward,1289835,Babarpur,True,False
+Jhabua,not_found,,,,True,False
+Katni,not_found,,,,True,False
+Khandwa (East Nimar),not_found,,,,True,False
+Khargone (West Nimar),not_found,,,,True,False
+MAUGANJ,not_found,,,,True,False
+Maihar,not_found,,,,True,False
+Mandla,not_found,,,,True,False
+Mandsaur,not_found,,,,True,False
+Morena,not_found,,,,True,False
+Narmadapuram,not_found,,,,True,False
+Narsimhapur,not_found,,,,True,False
+Neemuch,not_found,,,,True,False
+Niwari,not_found,,,,True,False
+Pandhurna,not_found,,,,True,False
+Panna,not_found,,,,True,False
+Raisen,not_found,,,,True,False
+Rajgarh,not_found,,,,True,False
+Ratlam,not_found,,,,True,False
+Rewa,single,Village,64014,Rewla Kham Pur,True,False
+Sagar,multiple,Village,961377,Sagarpur,True,False
+Satna,not_found,,,,True,False
+Sehore,not_found,,,,True,False
+Seoni,not_found,,,,True,False
+Shahdol,not_found,,,,True,False
+Shajapur,multiple,Village,961286,Shadipur,True,False
+Sheopur,single,Village,64024,Sher Pur Deri,True,False
+Shivpuri,not_found,,,,True,False
+Sidhi,not_found,,,,True,False
+Singrauli,not_found,,,,True,False
+Tikamgarh,not_found,,,,True,False
+Ujjain,not_found,,,,True,False
+Umaria,single,Village,961268,Garhi Jharia Maria,True,False
+Vidisha,not_found,,,,True,False
+Ahilyanagar,not_found,,,,True,False
+Akola,single,Village,64070,Asola (Ct),True,False
+Amravati,not_found,,,,True,False
+Beed,not_found,,,,True,False
+Bhandara,multiple,Ward,1289816,Shahdara,True,False
+Buldhana,not_found,,,,True,False
+Chandrapur,single,Village,961315,Chandpur,True,False
+Chhatrapati Sambhajinagar,not_found,,,,True,False
+Dharashiv,not_found,,,,True,False
+Dhule,not_found,,,,True,False
+Gadchiroli,not_found,,,,True,False
+Gondia,not_found,,,,True,False
+Hingoli,not_found,,,,True,False
+Jalgaon,not_found,,,,True,False
+Jalna,not_found,,,,True,False
+Kolhapur,not_found,,,,True,False
+Latur,not_found,,,,True,False
+Mumbai,not_found,,,,True,False
+Mumbai Suburban,not_found,,,,True,False
+Nagpur,not_found,,,,True,False
+Nanded,not_found,,,,True,False
+Nandurbar,not_found,,,,True,False
+Nashik,not_found,,,,True,False
+Palghar,not_found,,,,True,False
+Parbhani,single,Village,63974,Khan Pur Dhani (Ct),True,False
+Pune,not_found,,,,True,False
+Raigad,not_found,,,,True,False
+Ratnagiri,not_found,,,,True,False
+Sangli,multiple,Village,961334,Nangli Jalib,True,False
+Satara,not_found,,,,True,False
+Sindhudurg,not_found,,,,True,False
+Solapur,not_found,,,,True,False
+Thane,not_found,,,,True,False
+Wardha,not_found,,,,True,False
+Washim,not_found,,,,True,False
+Yavatmal,not_found,,,,True,False
+Bishnupur,not_found,,,,True,False
+Chandel,not_found,,,,True,False
+Churachandpur,not_found,,,,True,False
+Imphal East,not_found,,,,True,False
+Imphal West,not_found,,,,True,False
+Jiribam,not_found,,,,True,False
+Kakching,not_found,,,,True,False
+Kamjong,not_found,,,,True,False
+Kangpokpi,not_found,,,,True,False
+Noney,not_found,,,,True,False
+Pherzawl,not_found,,,,True,False
+Senapati,not_found,,,,True,False
+Tamenglong,not_found,,,,True,False
+Tengnoupal,not_found,,,,True,False
+Thoubal,not_found,,,,True,False
+Ukhrul,not_found,,,,True,False
+East Garo Hills,not_found,,,,True,False
+East Jaintia Hills,not_found,,,,True,False
+East Khasi Hills,not_found,,,,True,False
+Eastern West Khasi Hills,not_found,,,,True,False
+North Garo Hills,not_found,,,,True,False
+Ri Bhoi,not_found,,,,True,False
+South Garo Hills,not_found,,,,True,False
+South West Garo Hills,not_found,,,,True,False
+South West Khasi Hills,not_found,,,,True,False
+West Garo Hills,not_found,,,,True,False
+West Jaintia Hills,not_found,,,,True,False
+West Khasi Hills,not_found,,,,True,False
+Aizawl,not_found,,,,True,False
+Champhai,not_found,,,,True,False
+Hnahthial,not_found,,,,True,False
+Khawzawl,not_found,,,,True,False
+Kolasib,not_found,,,,True,False
+Lawngtlai,not_found,,,,True,False
+Lunglei,not_found,,,,True,False
+Mamit,not_found,,,,True,False
+Saitual,not_found,,,,True,False
+Serchhip,not_found,,,,True,False
+Siaha,not_found,,,,True,False
+Chumoukedima,not_found,,,,True,False
+Dimapur,not_found,,,,True,False
+Kiphire,not_found,,,,True,False
+Kohima,not_found,,,,True,False
+Longleng,not_found,,,,True,False
+Meluri,not_found,,,,True,False
+Mokokchung,not_found,,,,True,False
+Mon,not_found,,,,True,False
+Niuland,not_found,,,,True,False
+Noklak,not_found,,,,True,False
+Peren,not_found,,,,True,False
+Phek,not_found,,,,True,False
+Shamator,not_found,,,,True,False
+Tseminyu,not_found,,,,True,False
+Tuensang,not_found,,,,True,False
+Wokha,not_found,,,,True,False
+Zunheboto,not_found,,,,True,False
+Anugola,not_found,,,,True,False
+Balangir,multiple,Ward,1290032,Madangir,True,False
+Baleshwar,not_found,,,,True,False
+Baragada,single,Village,63983,Shakar Pur Baramad (Ct),True,False
+Bhadrak,not_found,,,,True,False
+Boudh,multiple,Ward,1289876,Budh Vhar,True,False
+Debagada,not_found,,,,True,False
+Dhenkanal,not_found,,,,True,False
+Gajapati,not_found,,,,True,False
+Ganjam,not_found,,,,True,False
+Jagatsinghapur,not_found,,,,True,False
+Jajpur,multiple,Village,961357,Rajpur Chhawni,True,False
+Jharsuguda,not_found,,,,True,False
+Kalahandi,not_found,,,,True,False
+Kandhamala,multiple,Ward,1289884,Kanjhawala,True,False
+Kataka,not_found,,,,True,False
+Kendrapada,not_found,,,,True,False
+Kendujhar,not_found,,,,True,False
+Khordha,not_found,,,,True,False
+Koraput,not_found,,,,True,False
+Malkangiri,not_found,,,,True,False
+Mayurbhanj,not_found,,,,True,False
+Nabarangpur,not_found,,,,True,False
+Nayagada,not_found,,,,True,False
+Nuapada,not_found,,,,True,False
+Puri,multiple,Ward,1289832,Braham Puri,True,False
+Rayagada,not_found,,,,True,False
+Sambalpur,multiple,Ward,1289858,Kamalpur,True,False
+Subarnapur,not_found,,,,True,False
+Sundaragada,not_found,,,,True,False
+Karaikal,multiple,Sub District,6083,Karawal Nagar,True,False
+Puducherry,single,State,34,Puducherry,True,False
+Amritsar,not_found,,,,True,False
+Barnala,single,Village,63920,Barwala (Ct),True,False
+Bathinda,not_found,,,,True,False
+Faridkot,not_found,,,,True,False
+Fatehgarh Sahib,not_found,,,,True,False
+Fazilka,not_found,,,,True,False
+Ferozepur,not_found,,,,True,False
+Gurdaspur,not_found,,,,True,False
+Hoshiarpur,not_found,,,,True,False
+Jalandhar,not_found,,,,True,False
+Kapurthala,not_found,,,,True,False
+Ludhiana,not_found,,,,True,False
+Malerkotla,not_found,,,,True,False
+Mansa,not_found,,,,True,False
+Moga,single,Village,961273,Joga Bai,True,False
+Pathankot,not_found,,,,True,False
+Patiala,multiple,Ward,1289990,Matiala,True,False
+Rupnagar,multiple,Ward,1289999,Raj Nagar,True,False
+S.A.S Nagar,multiple,Ward,1289963,Hari Nagar-A,True,False
+Sangrur,not_found,,,,True,False
+Shahid Bhagat Singh Nagar,not_found,,,,True,False
+Sri Muktsar Sahib,not_found,,,,True,False
+Tarn Taran,not_found,,,,True,False
+Ajmer,single,Ward,1289935,Ajmeri Gate,True,False
+Alwar,not_found,,,,True,False
+Balotra,not_found,,,,True,False
+Banswara,not_found,,,,True,False
+Baran,not_found,,,,True,False
+Barmer,not_found,,,,True,False
+Beawar,not_found,,,,True,False
+Bharatpur,not_found,,,,True,False
+Bhilwara,not_found,,,,True,False
+Bikaner,not_found,,,,True,False
+Bundi,not_found,,,,True,False
+Chittorgarh,not_found,,,,True,False
+Churu,not_found,,,,True,False
+Dausa,not_found,,,,True,False
+Deeg,not_found,,,,True,False
+Dholpur,not_found,,,,True,False
+Didwana-Kuchaman,not_found,,,,True,False
+Dungarpur,multiple,Village,64051,Dindar Pur (Ct),True,False
+Ganganagar,not_found,,,,True,False
+Hanumangarh,not_found,,,,True,False
+Jaipur,multiple,Ward,1290051,Jaitpur,True,False
+Jaisalmer,not_found,,,,True,False
+Jalore,not_found,,,,True,False
+Jhalawar,not_found,,,,True,False
+Jhunjhunu,not_found,,,,True,False
+Jodhpur,single,Village,63902,Bodh Pur Bija Pur,True,False
+Karauli,not_found,,,,True,False
+Khairthal-Tijara,not_found,,,,True,False
+Kota,multiple,Village,961331,Kotla,True,False
+Kotputli-Behror,not_found,,,,True,False
+Nagaur,multiple,Ward,1289866,Adarsh Nagar,True,False
+Pali,multiple,Village,64086,Aali (Ct),True,False
+Phalodi,not_found,,,,True,False
+Pratapgarh,not_found,,,,True,False
+Rajsamand,not_found,,,,True,False
+Salumbar,not_found,,,,True,False
+Sawai Madhopur,not_found,,,,True,False
+Sikar,single,Village,64036,Shikar Pur,True,False
+Sirohi,not_found,,,,True,False
+Tonk,not_found,,,,True,False
+Udaipur,not_found,,,,True,False
+Gangtok,not_found,,,,True,False
+Gyalshing,not_found,,,,True,False
+Mangan,single,Village,64029,Kangan Heri,True,False
+Namchi,not_found,,,,True,False
+Pakyong,not_found,,,,True,False
+Soreng,not_found,,,,True,False
+Ariyalur,not_found,,,,True,False
+Chengalpattu,not_found,,,,True,False
+Chennai,not_found,,,,True,False
+Coimbatore,not_found,,,,True,False
+Cuddalore,not_found,,,,True,False
+Dharmapuri,not_found,,,,True,False
+Dindigul,not_found,,,,True,False
+Erode,not_found,,,,True,False
+Kallakurichi,not_found,,,,True,False
+Kancheepuram,not_found,,,,True,False
+Kanniyakumari,not_found,,,,True,False
+Karur,not_found,,,,True,False
+Krishnagiri,not_found,,,,True,False
+Madurai,not_found,,,,True,False
+Mayiladuthurai,not_found,,,,True,False
+Nagapattinam,not_found,,,,True,False
+Namakkal,not_found,,,,True,False
+Perambalur,not_found,,,,True,False
+Pudukkottai,not_found,,,,True,False
+Ramanathapuram,not_found,,,,True,False
+Ranipet,not_found,,,,True,False
+Salem,single,Village,63951,Salem Pur Majra Burari,True,False
+Sivaganga,not_found,,,,True,False
+Tenkasi,not_found,,,,True,False
+Thanjavur,not_found,,,,True,False
+The Nilgiris,not_found,,,,True,False
+Theni,not_found,,,,True,False
+Thiruvallur,not_found,,,,True,False
+Thiruvarur,not_found,,,,True,False
+Thoothukkudi,not_found,,,,True,False
+Tiruchirappalli,not_found,,,,True,False
+Tirunelveli,not_found,,,,True,False
+Tirupathur,not_found,,,,True,False
+Tiruppur,not_found,,,,True,False
+Tiruvannamalai,not_found,,,,True,False
+Vellore,not_found,,,,True,False
+Viluppuram,not_found,,,,True,False
+Virudhunagar,not_found,,,,True,False
+Adilabad,not_found,,,,True,False
+Bhadradri Kothagudem,not_found,,,,True,False
+Hanumakonda,not_found,,,,True,False
+Hyderabad,not_found,,,,True,False
+Jagitial,not_found,,,,True,False
+Jangoan,not_found,,,,True,False
+Jayashankar Bhupalapally,not_found,,,,True,False
+Jogulamba Gadwal,not_found,,,,True,False
+Kamareddy,not_found,,,,True,False
+Karimnagar,multiple,Ward,1289963,Hari Nagar-A,True,False
+Khammam,not_found,,,,True,False
+Kumuram Bheem Asifabad,not_found,,,,True,False
+Mahabubabad,not_found,,,,True,False
+Mahabubnagar,single,Ward,1289967,Mahavir Nagar,True,False
+Mancherial,not_found,,,,True,False
+Medak,not_found,,,,True,False
+Medchal Malkajgiri,not_found,,,,True,False
+Mulugu,not_found,,,,True,False
+Nagarkurnool,not_found,,,,True,False
+Nalgonda,not_found,,,,True,False
+Narayanpet,not_found,,,,True,False
+Nirmal,not_found,,,,True,False
+Nizamabad,not_found,,,,True,False
+Peddapalli,not_found,,,,True,False
+Rajanna Sircilla,not_found,,,,True,False
+Ranga Reddy,not_found,,,,True,False
+Sangareddy,not_found,,,,True,False
+Siddipet,not_found,,,,True,False
+Suryapet,not_found,,,,True,False
+Vikarabad,not_found,,,,True,False
+Wanaparthy,not_found,,,,True,False
+Warangal,not_found,,,,True,False
+Yadadri Bhuvanagiri,not_found,,,,True,False
+Dadra And Nagar Haveli,single,State,38,The Dadra And Nagar Haveli And Daman And Diu,True,False
+Daman,single,State,38,The Dadra And Nagar Haveli And Daman And Diu,True,False
+Diu,single,State,38,The Dadra And Nagar Haveli And Daman And Diu,True,False
+Dhalai,not_found,,,,True,False
+Gomati,not_found,,,,True,False
+Khowai,not_found,,,,True,False
+North Tripura,not_found,,,,True,False
+Sepahijala,not_found,,,,True,False
+South Tripura,not_found,,,,True,False
+Unakoti,not_found,,,,True,False
+West Tripura,not_found,,,,True,False
+Agra,not_found,,,,True,False
+Aligarh,not_found,,,,True,False
+Ambedkar Nagar,not_found,,,,True,False
+Amethi,not_found,,,,True,False
+Amroha,not_found,,,,True,False
+Auraiya,not_found,,,,True,False
+Ayodhya,not_found,,,,True,False
+Azamgarh,not_found,,,,True,False
+Baghpat,not_found,,,,True,False
+Bahraich,not_found,,,,True,False
+Ballia,not_found,,,,True,False
+Balrampur,not_found,,,,True,False
+Banda,single,Village,64085,Molar Band (Ct),True,False
+Bara Banki,not_found,,,,True,False
+Bareilly,not_found,,,,True,False
+Basti,single,Sub District,7578,Shakur Basti,True,False
+Bhadohi,not_found,,,,True,False
+Bijnor,not_found,,,,True,False
+Budaun,not_found,,,,True,False
+Bulandshahr,not_found,,,,True,False
+Chandauli,not_found,,,,True,False
+Chitrakoot,not_found,,,,True,False
+Deoria,not_found,,,,True,False
+Etah,not_found,,,,True,False
+Etawah,not_found,,,,True,False
+Farrukhabad,not_found,,,,True,False
+Fatehpur,multiple,Village,63879,Fateh Pur Jat,True,False
+Firozabad,not_found,,,,True,False
+Gautam Buddha Nagar,not_found,,,,True,False
+Ghaziabad,not_found,,,,True,False
+Ghazipur,single,Village,961318,Ghazipur,True,False
+Gonda,multiple,Ward,1289831,Ghonda,True,False
+Gorakhpur,single,Village,64005,Surakh Pur,True,False
+Hapur,not_found,,,,True,False
+Hardoi,not_found,,,,True,False
+Hathras,not_found,,,,True,False
+Jalaun,not_found,,,,True,False
+Jaunpur,single,Village,64037,Jain Pur(Un-Inhabited),True,False
+Jhansi,not_found,,,,True,False
+Kannauj,not_found,,,,True,False
+Kanpur Dehat,not_found,,,,True,False
+Kanpur Nagar,not_found,,,,True,False
+Kasganj,not_found,,,,True,False
+Kaushambi,not_found,,,,True,False
+Kheri,multiple,Village,961288,Jawala Heri,True,False
+Kushinagar,not_found,,,,True,False
+Lalitpur,multiple,Ward,1289852,Alipur,True,False
+Lucknow,not_found,,,,True,False
+Mahoba,not_found,,,,True,False
+Mahrajganj,not_found,,,,True,False
+Mainpuri,single,Village,64037,Jain Pur(Un-Inhabited),True,False
+Mathura,not_found,,,,True,False
+Mau,multiple,Ward,1289825,Maujpur,True,False
+Meerut,not_found,,,,True,False
+Mirzapur,single,Village,961374,Mirzapur,True,False
+Moradabad,single,Village,64055,Muradabad Pahari (Ct),True,False
+Muzaffarnagar,not_found,,,,True,False
+Pilibhit,not_found,,,,True,False
+Prayagraj,not_found,,,,True,False
+Rae Bareli,not_found,,,,True,False
+Rampur,single,Ward,1289919,Ram Pura,True,False
+Saharanpur,not_found,,,,True,False
+Sambhal,single,Village,64058,Sambhalka (Ct),True,False
+Sant Kabir Nagar,not_found,,,,True,False
+Shahjahanpur,not_found,,,,True,False
+Shamli,not_found,,,,True,False
+Shrawasti,not_found,,,,True,False
+Siddharthnagar,single,Ward,1290009,Sidharth Nagar,True,False
+Sitapur,single,Ward,1289970,Sitapuri,True,False
+Sonbhadra,not_found,,,,True,False
+Sultanpur,multiple,Village,63948,Sultan Pur Majra (Ct),True,False
+Unnao,not_found,,,,True,False
+Varanasi,not_found,,,,True,False
+Almora,not_found,,,,True,False
+Bageshwar,not_found,,,,True,False
+Chamoli,not_found,,,,True,False
+Champawat,not_found,,,,True,False
+Dehradun,not_found,,,,True,False
+Haridwar,not_found,,,,True,False
+Nainital,not_found,,,,True,False
+Pauri Garhwal,not_found,,,,True,False
+Pithoragarh,not_found,,,,True,False
+Rudraprayag,not_found,,,,True,False
+Tehri Garhwal,not_found,,,,True,False
+Udham Singh Nagar,not_found,,,,True,False
+Uttarkashi,not_found,,,,True,False
+Alipurduar,not_found,,,,True,False
+Bankura,not_found,,,,True,False
+Birbhum,not_found,,,,True,False
+Cooch Behar,not_found,,,,True,False
+Dakshin Dinajpur,not_found,,,,True,False
+Darjeeling,not_found,,,,True,False
+Hooghly,not_found,,,,True,False
+Howrah,not_found,,,,True,False
+Jalpaiguri,not_found,,,,True,False
+Jhargram,not_found,,,,True,False
+Kalimpong,not_found,,,,True,False
+Kolkata,not_found,,,,True,False
+Malda,single,Ward,1289862,Malka Ganj,True,False
+Murshidabad,not_found,,,,True,False
+Nadia,not_found,,,,True,False
+North 24 Parganas,not_found,,,,True,False
+Paschim Bardhaman,not_found,,,,True,False
+Paschim Medinipur,not_found,,,,True,False
+Purba Bardhaman,not_found,,,,True,False
+Purba Medinipur,not_found,,,,True,False
+Purulia,not_found,,,,True,False
+South 24 Parganas,not_found,,,,True,False
+Uttar Dinajpur,not_found,,,,True,False
+Anantapur,not_found,,,,False,False
+Konaseema,not_found,,,,False,False
+Spsr Nellore,not_found,,,,False,False
+Visakhapatanam,not_found,,,,False,False
+Y.S.R.,not_found,,,,False,False
+Karimganj,not_found,,,,False,False
+Baloda Bazar,not_found,,,,False,False
+Dantewada,not_found,,,,False,False
+Gaurella Pendra Marwahi,not_found,,,,False,False
+Kabirdham,not_found,,,,False,False
+Khairgarh Chhuikhadan Gandai,not_found,,,,False,False
+Manendragarh Chirimiri Bharatpur,not_found,,,,False,False
+Mohla Manpur Ambagarh Chouki,not_found,,,,False,False
+Sarangarh Bilaigarh,not_found,,,,False,False
+Kanker,not_found,,,,False,False
+Ahmadabad,not_found,,,,False,False
+Dohad,not_found,,,,False,False
+Dang,single,Village,64057,Malik Pur Kohi Alias Rang Puri (Ct),False,False
+Charki Dadri,not_found,,,,False,False
+Lahul And Spiti,not_found,,,,False,False
+Ramanagara,multiple,Ward,1289822,Ram Nagar,False,False
+Chamarajanagara,not_found,,,,False,False
+Davangere,not_found,,,,False,False
+Vijayanagar,not_found,,,,False,False
+Agar Malwa,not_found,,,,False,False
+East Nimar,not_found,,,,False,False
+Khargone,not_found,,,,False,False
+Itanagar capital complex,not_found,,,,False,False
+Narsinghpur,not_found,,,,False,False
+Ahmednagar,not_found,,,,False,False
+Osmanabad,not_found,,,,False,False
+Saiha,not_found,,,,False,False
+Anugul,not_found,,,,False,False
+Bargarh,not_found,,,,False,False
+Deogarh,not_found,,,,False,False
+Jajapur,multiple,Village,63992,Raja Pur Khurd (Ct),False,False
+Kandhamal,not_found,,,,False,False
+Cuttack,not_found,,,,False,False
+Kendrapara,not_found,,,,False,False
+Nayagarh,multiple,Ward,1289996,Najafgarh,False,False
+Sonepur,not_found,,,,False,False
+Sundargarh,not_found,,,,False,False
+Mahe + Pondicherry + Yanam,not_found,,,,False,False
+Ajmer + Kekri,not_found,,,,False,False
+Bhilwara + Shahpura,not_found,,,,False,False
+Didwana Kuchaman,not_found,,,,False,False
+Ganganagar + Anoopgarh,not_found,,,,False,False
+Jaipur + Dudu + Jaipur Gramin,not_found,,,,False,False
+Jalore + Sanchor,not_found,,,,False,False
+Jodhpur + Jodhpur Gramin,not_found,,,,False,False
+Sawai Madhopur + Gangapurcity,not_found,,,,False,False
+Sikar + Neem Ka Thana,not_found,,,,False,False
+Kanchipuram,not_found,,,,False,False
+Tuticorin,not_found,,,,False,False
+Villupuram,not_found,,,,False,False
+Barabanki,not_found,,,,False,False
+Kushi Nagar,not_found,,,,False,False
+Maharajganj,not_found,,,,False,False
+Sant Kabeer Nagar,not_found,,,,False,False
+Shravasti,not_found,,,,False,False
+Siddharth Nagar,single,Ward,1290009,Sidharth Nagar,False,False
+Rudra Prayag,not_found,,,,False,False
+Udam Singh Nagar,not_found,,,,False,False
+Uttar Kashi,not_found,,,,False,False
+Coochbehar,not_found,,,,False,False
+Dinajpur Dakshin,not_found,,,,False,False
+Maldah,not_found,,,,False,False
+24 Paraganas North,not_found,,,,False,False
+Medinipur West,not_found,,,,False,False
+Medinipur East,not_found,,,,False,False
+24 Paraganas South,not_found,,,,False,False
+Dinajpur Uttar,not_found,,,,False,False
